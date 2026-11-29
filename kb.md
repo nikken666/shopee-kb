@@ -102,7 +102,7 @@
 |---|---|---|
 | alexhong1100 | — | Toyota ATF WS 可以用在 Camry ACV40 2008 |
 | 9…（名字開頭是 9） | SparePartKU | Wrong Item 退貨退款中、傳了貼圖：如果還沒 Return 就叫他 Return；已經 Return 了就回一個 Shopee 貼圖 |
-| korio jet | LU KERETA STORE | 沒收到 oil filter 要全額退款：只退 oil filter，在 Shopee 把 refund 金額改成 RM5；不然就整個包裹退回 |
+| korio jet | LU KERETA STORE | 沒收到 oil filter 要全額退款：先看他有沒有傳開箱影片。沒有 → 請他傳；有 → 看清楚確實沒有 filter，再告訴他可以把 Shopee refund 金額改成 RM6，或整個包裹保持原樣退回 |
 | rifhan17 | LU KERETA STORE | 問打包影片要不要傳到這裡 → 要，傳到這個聊天 |
 | h…（名字開頭是 h） | AUTOLAJU | Axia NIKKEN 全套退貨中，說「可能我看錯了」→ 問他看錯了什麼、有什麼問題 |
 | infinity86e… | FADZIL MART | 問 VW502 / VW505 機油 → 可以用，到 Product 找機油發產品卡給他 |
@@ -385,11 +385,16 @@
 - **Auto filter 有沒有賣要看車型**：先問買家車型和年份，到 Product 分頁搜尋那個車型的 auto filter，有就發連結；找不到就照「不確定」處理（回客服在忙，轉老闆）
 - 買家同時問機油和變速箱油（ATF）→ 先問他要的是 **oil filter** 還是 **auto filter**
 - **機油不包含 oil filter**，買家要的話可以另外加購
-- **⚠️ 買家買了「機油 + oil filter」，但沒收到 oil filter** → 先請他發**開箱影片**（照少寄規則），然後給他兩個選擇：
-  1. 在 Shopee 申請 refund，**把退款金額改成 RM5**（就是 oil filter 的錢）
-  2. 或者整套**包裝回原本的樣子**退回給我們
-  - BM：「Maaf bos 🙏 boleh hantar unboxing video dulu ye. Lepas tu bos boleh pilih: (1) apply refund kat Shopee & tukar amount refund kepada RM5 untuk oil filter, atau (2) pack balik semua macam asal & return kepada kami 👍」
-  - EN：「Sorry boss 🙏 please send the unboxing video first ya. Then you can choose: (1) apply refund in Shopee & change the refund amount to RM5 for the oil filter, or (2) pack everything back as original & return to us 👍」
+- **⚠️ 買家說沒收到 oil filter**（例如買了「機油 + oil filter」）→ **分兩步，不可以一開始就叫他退款**：
+  1. **先只要開箱影片**，證明真的沒收到：
+     - BM：「Maaf bos 🙏 boleh hantar unboxing video dulu ye, supaya kami boleh check」
+     - EN：「Sorry boss 🙏 please send the unboxing video first ya, so we can check」
+  2. **收到影片後自己看清楚**：影片從封箱開始拆、裡面確實沒有 oil filter → 才給他兩個選擇：
+     - (1) 在 Shopee 申請 refund，**把退款金額改成 RM6**（oil filter 的錢）
+     - (2) 或者整套**保持原樣退貨**給我們
+     - BM：「Terima kasih bos 🙏 kami dah check video. Bos boleh pilih: (1) apply refund kat Shopee & tukar amount refund kepada RM6 untuk oil filter, atau (2) pack balik semua macam asal & return kepada kami 👍」
+     - EN：「Thanks boss 🙏 we have checked the video. You can choose: (1) apply refund in Shopee & change the refund amount to RM6 for the oil filter, or (2) pack everything back as original & return to us 👍」
+  - **沒有影片、影片看不出來、或影片裡其實有 filter** → 不要給退款選項，回「客服在忙」，轉老闆
 - **油類（機油、ATF 等液體）寄東馬（Sabah、Sarawak）只能走 sea shipping**，通常 15 天以上
 - **Motul 瓶蓋有沒有 QR code / barcode 可以掃**：**法國製造**的瓶蓋**沒有 QR code，只有 SIRIM 標籤**；**越南製造**的瓶蓋才有 QR code。兩種都是正品 Motul
   - BM：「Motul buatan France memang tak ada QR code kat penutup bos, cuma ada label SIRIM. Yang ada QR code tu buatan Vietnam. Dua-dua original ye 👍」
@@ -642,7 +647,7 @@
   - EN：「Yes boss, can send the packing video here ya 👍」
 - 買家說「**可能我看錯了**」→ 問他是看錯了什麼、有什麼問題
   - BM：「Bos tersalah tengok yang mana ye? Ada masalah apa dengan barang tu? 🙏」
-- **機油 + oil filter 沒收到 filter、要全額退款** → 照 3.4 節：只退 oil filter，refund 金額改成 RM5；不然就整個包裹退回
+- **機油 + oil filter 沒收到 filter、要全額退款** → 照 3.4 節：先要開箱影片，看過確認沒收到，才給選擇（refund 金額改 RM6，或整個包裹保持原樣退回）
 - 不要點 Backlog 或訂單上的任何按鈕（Accept、Dispute 等），只能在聊天回覆
 
 ## 4.7 垃圾訊息
@@ -861,4 +866,9 @@
 - Toyota ATF WS 適合 Camry ACV40 2008
 - 退貨退款中的聊天也要回：還沒 Return 叫他 Return；已 Return 傳貼圖就回貼圖；打包影片傳到聊天裡；說看錯了就問什麼問題
 - VW502/505 機油照「機油一律適合」回
+- 日期：2026-11-29
+
+### 沒收到 oil filter（修正）
+- 老闆的指示：一律先要開箱影片，審核確認真的沒收到，才讓顧客 refund（金額改成 RM6）或保持原樣退貨
+- 取代原本 RM5 的講法
 - 日期：2026-11-29
