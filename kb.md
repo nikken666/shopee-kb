@@ -94,9 +94,18 @@
 - BM：「Hi bos 🙏 untuk return ni, tolong hantar balik full set (semua sekali) & pack barang elok-elok ye, kalau boleh record video masa packing. Tulis sebab return dengan jelas dulu baru hantar balik ye. Bila kami dah terima barang, Shopee akan refund 👍」
 - EN：「Hi boss 🙏 for this return, please send back the full set (everything) & pack the item properly ya, better record a video while packing. Please write the return reason clearly before sending back. Once we receive the item, Shopee will refund you 👍」
 
-## 老闆交代的跟進
+## 老闆交代的跟進（2026-11-29，到 12/1 為止）
 
-目前沒有。
+這些買家之前沒回或只收到「客服在忙」，老闆已經給了答案。每次任務**除了待回覆清單，也要處理這份清單**：到那間店的聊天找到買家（名字只給了開頭的，用店名和下面的描述找），**先看完聊天紀錄，已經照下面回過就不要再傳**；還沒回的就照著回（用買家的語言）。12/1 之後這份清單就不用管了。
+
+| 買家 | 店 | 要回什麼 |
+|---|---|---|
+| alexhong1100 | — | Toyota ATF WS 可以用在 Camry ACV40 2008 |
+| 9…（名字開頭是 9） | SparePartKU | Wrong Item 退貨退款中、傳了貼圖：如果還沒 Return 就叫他 Return；已經 Return 了就回一個 Shopee 貼圖 |
+| korio jet | LU KERETA STORE | 沒收到 oil filter 要全額退款：只退 oil filter，在 Shopee 把 refund 金額改成 RM5；不然就整個包裹退回 |
+| rifhan17 | LU KERETA STORE | 問打包影片要不要傳到這裡 → 要，傳到這個聊天 |
+| h…（名字開頭是 h） | AUTOLAJU | Axia NIKKEN 全套退貨中，說「可能我看錯了」→ 問他看錯了什麼、有什麼問題 |
+| infinity86e… | FADZIL MART | 問 VW502 / VW505 機油 → 可以用，到 Product 找機油發產品卡給他 |
 
 ## 轉老闆時
 
@@ -540,6 +549,7 @@
 | 產品 | 車型 | 年份 | 適合？ | 記錄日期 |
 |---|---|---|---|---|
 | GSP Kembara / Kembara DVVT drive shaft | Perodua Kembara 1.3 manual | 2000 | ✅ 可以用（老闆確認） | 2026-11-17 |
+| Toyota ATF WS | Toyota Camry ACV40 | 2008 | ✅ 可以用（老闆確認） | 2026-11-29 |
 | Honda ATF DW-1 | Honda Civic FD | 2007 | ✅ 可以用（老闆確認） | 2026-11-14 |
 | Perodua ATF D3-SP（原裝） | Perodua Myvi G3 | 2019 | ✅ 可以用 | 2026-11-11 |
 | P2A14 oil filter | 所有 Perodua 車型（包括 Alza） | — | ✅ 可以用（老闆確認） | 2026-11-03 |
@@ -591,6 +601,7 @@
 - **換 drive shaft** → 先看買家問的是哪個產品；**通常換 drive shaft 都建議一起換 oil seal**
   - BM：「Biasanya tukar drive shaft kami cadangkan tukar oil seal sekali ye bos 👍」
 - **歐洲車**（BMW、Mercedes、VW 等）→ 我們**暫時只賣機油、冷卻液（coolant）和 ATF**，其他零件沒有
+- **問 VW 502 / VW 505 這類歐洲車機油規格** → 照「機油一律適合」回可以用，再到 Product 分頁找機油發產品卡給他
   - BM：「Untuk kereta Eropah, buat masa ni kami cuma jual minyak enjin, coolant & ATF ye bos 🙏」
 - **Restock、缺貨** → 回「客服在忙」，轉老闆
 
@@ -617,10 +628,22 @@
 
 ## 4.6 不要回覆的聊天
 
-- 已經在**退貨退款流程中**的聊天（只在總結裡報告）
+- ~~已經在退貨退款流程中的聊天~~ → **改了（2026-11-29）**：退貨退款中的聊天**也要回**，照下面「退貨退款中的聊天」處理
 - 買家**自己店鋪的自動歡迎語**（不是真的問題）
 - **meenland** 的退款投訴：老闆自己處理
 - **iskandarkhairul379**：自己買錯零件，先不要理
+
+## 4.65 退貨退款中的聊天（老闆 2026-11-29 教的）
+
+- 買家**還沒申請 Return** → 叫他在 Shopee 申請 Return（照 4.3 節，original sealed condition、full set）
+- 買家**已經申請 Return，只傳貼圖、ok、thank you** → 回一個 **Shopee 貼圖**就好
+- 買家問「**打包影片要傳到這裡嗎？**」→ **要**，傳到這個聊天裡
+  - BM：「Ya bos, boleh hantar video packing kat sini ye 👍」
+  - EN：「Yes boss, can send the packing video here ya 👍」
+- 買家說「**可能我看錯了**」→ 問他是看錯了什麼、有什麼問題
+  - BM：「Bos tersalah tengok yang mana ye? Ada masalah apa dengan barang tu? 🙏」
+- **機油 + oil filter 沒收到 filter、要全額退款** → 照 3.4 節：只退 oil filter，refund 金額改成 RM5；不然就整個包裹退回
+- 不要點 Backlog 或訂單上的任何按鈕（Accept、Dispute 等），只能在聊天回覆
 
 ## 4.7 垃圾訊息
 
@@ -833,3 +856,9 @@
 ### 機油 + oil filter 少寄 filter
 - 老闆的指示：買家買機油 + oil filter 但沒收到 filter → 可以在 Shopee refund 金額改成 RM5，或整套包裝回原樣退回
 - 日期：2026-11-27
+
+### 11/29 老闆的回答
+- Toyota ATF WS 適合 Camry ACV40 2008
+- 退貨退款中的聊天也要回：還沒 Return 叫他 Return；已 Return 傳貼圖就回貼圖；打包影片傳到聊天裡；說看錯了就問什麼問題
+- VW502/505 機油照「機油一律適合」回
+- 日期：2026-11-29
