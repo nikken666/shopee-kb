@@ -83,6 +83,8 @@
    - 到**聊天**找到這位買家（在那間店的聊天裡搜尋買家名字）
    - 先看聊天紀錄：**之前已經傳過這則請求的，不要再傳**，只列在總結裡
    - 還沒傳過的 → 用買家的語言（看不出來就用 BM），照**退款類型**傳下面對應的訊息
+   - **特別情況：原因是沒收到 oil filter**（例如 Missing item、買了機油 + oil filter），但申請的是**全額退款** → 傳訊息請他**把退款金額改成 RM6**（只退 oil filter），不然就整套保持原樣退貨；還沒傳開箱影片的，也請他傳
+     - BM：「Hi bos 🙏 untuk oil filter yang tak sampai, boleh tukar amount refund kepada RM6 je ye. Kalau nak full refund, kena return semua barang macam asal. Tolong hantar unboxing video juga ye」
 5. **絕對不可以**在 Backlog 頁面點 Accept、Dispute、Refund 或任何按鈕。只能看，不能按
 6. 給我總結：每張退款單的**類型**、買家、店名、Order ID、原因、剩餘時間、有沒有傳訊息。**剩餘時間少於 1 天的放最上面標「緊急」**，我要自己決定 accept 還是 dispute
 
@@ -394,7 +396,10 @@
      - (2) 或者整套**保持原樣退貨**給我們
      - BM：「Terima kasih bos 🙏 kami dah check video. Bos boleh pilih: (1) apply refund kat Shopee & tukar amount refund kepada RM6 untuk oil filter, atau (2) pack balik semua macam asal & return kepada kami 👍」
      - EN：「Thanks boss 🙏 we have checked the video. You can choose: (1) apply refund in Shopee & change the refund amount to RM6 for the oil filter, or (2) pack everything back as original & return to us 👍」
-  - **沒有影片、影片看不出來、或影片裡其實有 filter** → 不要給退款選項，回「客服在忙」，轉老闆
+  - **沒有影片** → **繼續請他發開箱影片**，不要給退款選項，也不用轉老闆
+  - **影片看不出來、或影片裡其實有 filter** → 不要給退款選項，回「客服在忙」，轉老闆
+  - **買家已經在 Shopee 申請了全額退款**（不是 RM6）→ 請他**把退款金額改成 RM6**（只退 oil filter），不然就整套保持原樣退貨（每天退款單檢查時也會處理，見操作說明任務二）
+    - BM：「Bos, untuk oil filter yang tak sampai, boleh tukar amount refund kepada RM6 je ye 🙏 kalau nak full refund, kena return semua barang macam asal」
 - **油類（機油、ATF 等液體）寄東馬（Sabah、Sarawak）只能走 sea shipping**，通常 15 天以上
 - **Motul 瓶蓋有沒有 QR code / barcode 可以掃**：**法國製造**的瓶蓋**沒有 QR code，只有 SIRIM 標籤**；**越南製造**的瓶蓋才有 QR code。兩種都是正品 Motul
   - BM：「Motul buatan France memang tak ada QR code kat penutup bos, cuma ada label SIRIM. Yang ada QR code tu buatan Vietnam. Dua-dua original ye 👍」
