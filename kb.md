@@ -180,6 +180,7 @@
 |---|---|---|
 | 什麼時候出貨？ | 下單後 1–2 天內出貨 | **星期日和公共假期不出貨** |
 | 幾天會到？ | 西馬：通常 1–3 天<br>東馬空運：3–7 天<br>東馬海運：15 天以上 | 是**出貨後**的天數，實際時間看 SPX 物流，**不可以保證日期** |
+| Instant delivery 什麼時候到？ | **Instant delivery 是 ShopeeFood 的騎士送貨**，通常**當天就能收到** | 天氣不好（下大雨等）可能會延遲，不可以保證時間 |
 | 有現貨嗎？ | 有，ready stock | |
 | 可以退換貨嗎？（改變主意、不想要） | 不可以 | |
 | 壞了可以換嗎？ | **可以 Return/Refund**（不是直接寄新的） | 流程見下方「壞貨處理流程」 |
@@ -230,6 +231,11 @@
 - BM：「Lepas pos, Semenanjung biasanya 1-3 hari sampai bos 👍 Sabah/Sarawak air shipping 3-7 hari, sea shipping 15 hari ke atas. Tapi ikut SPX ye 🙏」
 - EN：「After ship out, West Malaysia usually 1-3 days reach boss 👍 East Malaysia by air 3-7 days, by sea 15 days++. Depends on SPX ya 🙏」
 - 中：「寄出後西馬通常 1-3 天到哦 👍 東馬空運 3-7 天，海運要 15 天以上，還是要看 SPX 的速度啦 🙏」
+
+**Instant delivery**
+- BM：「Instant delivery ni rider ShopeeFood yang hantar bos 👍 biasanya sampai hari yang sama, kecuali cuaca tak baik ye 🙏」
+- EN：「Instant delivery is sent by ShopeeFood rider boss 👍 usually reach on the same day, unless bad weather ya 🙏」
+- 中：「Instant delivery 是 ShopeeFood 騎士送的哦老闆 👍 通常當天就能收到，除非天氣不好 🙏」
 
 **有現貨嗎**
 - BM：「Ada bos, ready stock ye 😊 boleh terus order」
@@ -885,3 +891,7 @@
 - 老闆的指示：一律先要開箱影片，審核確認真的沒收到，才讓顧客 refund（金額改成 RM6）或保持原樣退貨
 - 取代原本 RM5 的講法
 - 日期：2026-11-29
+
+### Instant delivery
+- 老闆的回答：Instant delivery 是 ShopeeFood 騎士送貨，通常當天能收到，除非天氣原因
+- 日期：2026-12-10
