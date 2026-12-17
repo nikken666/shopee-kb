@@ -439,6 +439,10 @@
   - EN：「Yes boss, this set comes in a pair, left & right (L & R) ya 👍」
 - **Free mileage sticker**：通常 **4 公升的機油都會送 mileage sticker**。買家問有沒有送 → 先看他**訂單買的是哪款油**：是 4L 的就說有送；不是 4L 或看不出來 → 回「客服在忙」，轉老闆
   - BM：「Ya bos, minyak 4L ni ada free mileage sticker sekali ye 😊」
+- **買家傳機油圖片問是不是舊包裝**（例如 Shell Helix HX7 舊款瓶子）→ 回**對，是舊包裝**
+  - BM：「Ya bos, itu packaging lama ye 👍」
+  - EN：「Yes boss, that is the old packaging ya 👍」
+  - 中：「對的老闆，那個是舊包裝哦 👍」
 - 上面沒寫的車型、容量、規格 → 不確定就轉老闆
 
 ## 3.41 ⚠️ 所有退貨都要退 full set
@@ -449,6 +453,9 @@
 - **買家想重新下單、要換新的（replacement）** → 我們不直接換新，**一律要先 Return**：在 Shopee 申請 Return/Refund，整套（full set）寄回，Shopee 退款後再自己重新下單
   - BM：「Bos, untuk tukar barang kena buat Return dulu ye 🙏 apply Return/Refund kat Shopee, hantar balik full set, lepas Shopee refund bos boleh order semula 👍」
 - **漏油、壞貨退貨** → 叫買家選「**Return with original sealed condition**」申請退貨退款
+- **壞貨、包裝破損，買家想自己來店換貨** → **不能來店換**，請他在 Shopee 申請 **Return/Refund**，原因選「**Outer packing damage**」，整套（full set）寄回，我們收到後 Shopee 退款
+  - BM：「Maaf bos 🙏 tak boleh tukar di kedai ye. Boleh apply Return/Refund kat Shopee (pilih Outer packing damage), hantar balik full set, bila kami terima Shopee akan refund 👍」
+  - EN：「Sorry boss 🙏 can't exchange at the shop ya. Please apply Return/Refund in Shopee (choose Outer packing damage), send back the full set, once we receive it Shopee will refund 👍」
 
 ## 3.43 Warranty 期限（依品牌）
 
@@ -585,6 +592,8 @@
 | Perodua ATF D3-SP（原裝） | Perodua Myvi G3 | 2019 | ✅ 可以用 | 2026-11-11 |
 | P2A14 oil filter | 所有 Perodua 車型（包括 Alza） | — | ✅ 可以用（老闆確認） | 2026-11-03 |
 | mohamadhizir 問的那款 ATF | Mercedes B-Class W245 | — | ✅ 可以用（老闆確認） | 2026-11-02 |
+| ORI Mitsubishi 前碟盤（標題寫 Proton Saga BLM VVT，沒寫年份） | Proton Saga VVT | 2016 | ✅ 可以用（老闆確認） | 2026-12-15 |
+| Toyota CVT Fluid FE | Perodua Alza | 2022 | ❌ 不能用（Alza 2022 不是 CVT；回買家時不解釋原因） | 2026-12-17 |
 
 ## 4. 轉給真人處理（不要自己回答）
 
@@ -902,3 +911,10 @@
 ### Instant delivery
 - 老闆的回答：Instant delivery 是 ShopeeFood 騎士送貨，通常當天能收到，除非天氣原因
 - 日期：2026-12-10
+
+### 12/15、12/17 老闆在 WhatsApp 的回答（從 learned.md 整理）
+- ORI Mitsubishi 前碟盤（標題 Proton Saga BLM VVT）適合 Saga VVT 2016（已加進 3.5 節）
+- 壞貨、包裝破損不能來店換，請買家在 Shopee 申請 Return/Refund（Outer packing damage），full set 寄回（已加進 3.41 節）
+- 買家傳舊包裝機油圖（例如 Shell Helix HX7）問是不是舊包裝 → 對（已加進 3.4 節）
+- Toyota CVT Fluid FE 不適合 Alza 2022，因為不是 CVT（已加進 3.5 節）
+- 日期：2026-12-15、2026-12-17
