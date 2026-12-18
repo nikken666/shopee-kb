@@ -22,3 +22,6 @@
 2026-12-18｜問 Myvi KYB RS Ultra 套裝的 absorber mounting 有沒有 bearing、bearing 對不對｜有，mounting 是用 bearing 的，bearing 號碼 48609-BZ060
 2026-12-18｜買家嫌送太慢、已申請 Refund Only 並表示不滿（Shopee 審核中）｜不理，只發一個 emoji
 2026-12-18｜買機油送 oil filter，買家傳開箱影片說沒收到 filter、要全額退款｜把貨原樣退回，或 refund RM5（金額改成 RM5）
+2026-12-18｜買家問避震器套裝（例如 KYB RS Ultra）有沒有不含 bearing 的套裝、想找沒 bearing 的 absorber｜我們的套裝都是 Alza type（含 bearing）；建議他買 1 set（front + rear）就好，然後另外單獨購買別的 absorber mounting
+2026-12-18｜買家等退貨退款驗收中，抱怨退貨太久、催退款（買家是自己無理由退款）｜這不是我們的問題，退款是由 Shopee 退的，不是商家；而且是買家自己無理由退款
+2026-12-18｜買家訂單被取消後罵客服、情緒不好（該買家已被公司系統封鎖，訊息可能發不出去）｜只發一個 emoji 給他
