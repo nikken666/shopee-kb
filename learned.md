@@ -18,3 +18,7 @@
 2026-12-17｜買家傳了打開紙箱的照片（像是少寄或東西不見），沒說問題｜問他怎麼了
 2026-12-17｜買家說少寄（例如傳動軸）、一直要影片問「Video mana ada」｜叫他提供 unboxing video 和包裹照片
 2026-12-17｜買家只傳了看不到內容的訊息（Message Not Supported）｜只發一個 emoji
+2026-12-18｜問冷卻液（例如 Mercedes-Benz Genuine 冷卻液）適不適合某車（例如 W205 C180 2016）｜可以
+2026-12-18｜問 Myvi KYB RS Ultra 套裝的 absorber mounting 有沒有 bearing、bearing 對不對｜有，mounting 是用 bearing 的，bearing 號碼 48609-BZ060
+2026-12-18｜買家嫌送太慢、已申請 Refund Only 並表示不滿（Shopee 審核中）｜不理，只發一個 emoji
+2026-12-18｜買機油送 oil filter，買家傳開箱影片說沒收到 filter、要全額退款｜把貨原樣退回，或 refund RM5（金額改成 RM5）
