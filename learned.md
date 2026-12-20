@@ -25,3 +25,6 @@
 2026-12-18｜買家問避震器套裝（例如 KYB RS Ultra）有沒有不含 bearing 的套裝、想找沒 bearing 的 absorber｜我們的套裝都是 Alza type（含 bearing）；建議他買 1 set（front + rear）就好，然後另外單獨購買別的 absorber mounting
 2026-12-18｜買家等退貨退款驗收中，抱怨退貨太久、催退款（買家是自己無理由退款）｜這不是我們的問題，退款是由 Shopee 退的，不是商家；而且是買家自己無理由退款
 2026-12-18｜買家訂單被取消後罵客服、情緒不好（該買家已被公司系統封鎖，訊息可能發不出去）｜只發一個 emoji 給他
+
+2026-12-20｜問 ORI HONDA 前碟盤（標題寫 Accord、Civic FD/FB、CRV S9A、Odyssey RC1，沒寫年份）能不能用在 CRV 2021｜不可以
+2026-12-20｜問有沒有賣 MB326 premix 冷卻液（Mercedes-Benz）｜沒有；我們有賣 MB325.6 紅色冷卻液
