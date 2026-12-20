@@ -47,3 +47,6 @@
 
 2026-12-20｜問 Pajero Sport / Triton 傳動軸能不能用在 Pajero V6｜不能；到 Product 搜尋 Pajero V6 傳動軸，發 Pajero V6 傳動軸的商品卡給他
 2026-12-20｜買家要沒有 ABS 的傳動軸版本（例如 Saga FLX manual，說之前被寄了有 ABS 的款裝不上）｜沒有辦法，沒辦法提供沒有 ABS 的
+2026-12-20｜問機油（例如 Castrol Magnatec 10W40 4L）是哪裡製造的｜不清楚，沒有注意看過
+2026-12-20｜問引擎腳膠（例如 Myvi P-ALZA MANUAL ENG MTG REAR）有沒有附 bracket｜沒有，不附 bracket
+2026-12-20｜問有沒有某品牌某車型的零件（例如 NIKKEN Vanette 起動馬達）｜有這個品牌的，但是比較貴，所以我們不賣
