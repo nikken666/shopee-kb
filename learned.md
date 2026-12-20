@@ -44,3 +44,6 @@
 2026-12-20｜問傳動軸（例如 Pajero Sport）是哪裡製造的｜發貨是 random brand，只是 clear stock，具體哪裡製造不清楚
 
 2026-12-20｜問有沒有賣某車型的 tie rod end（例如 Axia），Product 搜不到｜沒有
+
+2026-12-20｜問 Pajero Sport / Triton 傳動軸能不能用在 Pajero V6｜不能；到 Product 搜尋 Pajero V6 傳動軸，發 Pajero V6 傳動軸的商品卡給他
+2026-12-20｜買家要沒有 ABS 的傳動軸版本（例如 Saga FLX manual，說之前被寄了有 ABS 的款裝不上）｜沒有辦法，沒辦法提供沒有 ABS 的
