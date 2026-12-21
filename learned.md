@@ -64,3 +64,7 @@
 2026-12-21｜問 fully synthetic 機油（例如 Toyota 5W-30）可以跑幾公里｜fully synthetic 可以跑 10000km
 2026-12-21｜問 Toyota Vios dugong auto 2013 波箱油能不能用 ORI Toyota ATF T-IV｜可以
 2026-12-21｜買家問可不可以用 Lalamove 等 Shopee 以外方式購買或送貨｜我們只做 Shopee，請他在 Shopee 下單
+
+2026-12-21｜問 Toyota ATF Type T-IV 4L（例如 Estima）連 filter 一起換要幾公升｜不確定確實公升數，建議買兩個最好
+2026-12-21｜問 NIKKEN 前剎車皮（標題 Kia Picanto G3LA/G4LA）能不能用在 Naza Suria 2009｜不適用
+2026-12-21｜套裝多瓶油（例如 Perodua ATF 4 瓶）只爆 1 瓶，買家要求只賠 1 瓶｜要 return full set 才能退款
