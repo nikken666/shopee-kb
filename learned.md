@@ -55,3 +55,7 @@
 2026-12-21｜買家要求通知派送員（例如改送樓層）｜我們沒有派送員的聯絡方式，請他自己聯絡派送員，商家只負責出貨
 2026-12-21｜買家想大量購買，之後像是要電話號碼或 Shopee 以外聯絡｜跟他說 Shopee only
 2026-12-21｜問 VW G 052 182 A2 DSG 油能不能用在 Golf｜能用
+2026-12-21｜買家要求用黑色塑膠袋包裝｜儘量安排
+2026-12-21｜問 Myvi 1.3 / Kembara / Avanza 的起動馬達 (starter) 能不能用在 Toyota Rush 2008｜能用
+2026-12-21｜買家提醒要附 mileage sticker（即使訂單不是 4L 機油）｜好的，附送
+2026-12-21｜問有沒有 Proton 牌的 semi synthetic 機油｜Proton 目前只有 fully synthetic 5W-30；Shell HX7 也可以用（Proton 的油是 Shell 調校的）
