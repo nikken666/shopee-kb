@@ -59,3 +59,8 @@
 2026-12-21｜問 Myvi 1.3 / Kembara / Avanza 的起動馬達 (starter) 能不能用在 Toyota Rush 2008｜能用
 2026-12-21｜買家提醒要附 mileage sticker（即使訂單不是 4L 機油）｜好的，附送
 2026-12-21｜問有沒有 Proton 牌的 semi synthetic 機油｜Proton 目前只有 fully synthetic 5W-30；Shell HX7 也可以用（Proton 的油是 Shell 調校的）
+
+2026-12-21｜Alza / Myvi 後避震（例如 KYB RS Ultra，買家要 Alza 但訂單寫 Myvi）能不能通用｜後面的 Alza、Myvi 都一樣用；跟顧客說明，不接受請不要下單
+2026-12-21｜問 fully synthetic 機油（例如 Toyota 5W-30）可以跑幾公里｜fully synthetic 可以跑 10000km
+2026-12-21｜問 Toyota Vios dugong auto 2013 波箱油能不能用 ORI Toyota ATF T-IV｜可以
+2026-12-21｜買家問可不可以用 Lalamove 等 Shopee 以外方式購買或送貨｜我們只做 Shopee，請他在 Shopee 下單
