@@ -72,3 +72,5 @@
 2026-12-22｜買家傳車牌 / 車輛資料圖片、問 ATF 適不適合他的車（例如 Mercedes）｜先點開圖片看是什麼車型
 2026-12-22｜問套裝價錢（例如 NIKKEN 前下臂 + stabilizer link + bush 全套）是不是左右兩邊｜對，價錢是 full set（左右都有）
 2026-12-22｜問前下臂（例如 Daihatsu Kancil）是不是 TRW Taiwan｜不是
+
+2026-12-22｜問 Mercedes-Benz ATF（MB ATF）適不適合 C180 W205（買家傳了車輛資料圖，車型是 C180 W205 約 2016）｜不適合
