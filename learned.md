@@ -68,3 +68,7 @@
 2026-12-21｜問 Toyota ATF Type T-IV 4L（例如 Estima）連 filter 一起換要幾公升｜不確定確實公升數，建議買兩個最好
 2026-12-21｜問 NIKKEN 前剎車皮（標題 Kia Picanto G3LA/G4LA）能不能用在 Naza Suria 2009｜不適用
 2026-12-21｜套裝多瓶油（例如 Perodua ATF 4 瓶）只爆 1 瓶，買家要求只賠 1 瓶｜要 return full set 才能退款
+2026-12-22｜買家問冷門零件（例如 Daihatsu combination switch）有沒有、品牌、產地、能不能寄 Sabah、要實物照片｜只發一個 emoji
+2026-12-22｜買家傳車牌 / 車輛資料圖片、問 ATF 適不適合他的車（例如 Mercedes）｜先點開圖片看是什麼車型
+2026-12-22｜問套裝價錢（例如 NIKKEN 前下臂 + stabilizer link + bush 全套）是不是左右兩邊｜對，價錢是 full set（左右都有）
+2026-12-22｜問前下臂（例如 Daihatsu Kancil）是不是 TRW Taiwan｜不是
