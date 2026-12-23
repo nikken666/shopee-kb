@@ -76,3 +76,5 @@
 2026-12-22｜問 Mercedes-Benz ATF（MB ATF）適不適合 C180 W205（買家傳了車輛資料圖，車型是 C180 W205 約 2016）｜不適合
 2026-12-23｜買家收到寄錯的貨（例如訂 A 卻收到 radiator）、說想直接用這個貨並問價錢｜叫買家補差價就可以（例：radiator 補 RM130），金額以老闆當次回答為準，用買家的語言問他可不可以
 2026-12-23｜問 steering rack（例如 Toyota Vios NCP93 電動 steering rack，標題寫 100% NEW、1 年保固）是 original 還是 OEM｜是 OEM
+
+2026-12-23｜問 ORI Perodua absorber mounting（標題寫 Alza Myvi Viva Axia Bezza Kelisa Kenari，沒寫 Myvi 第幾代）能不能用在 Myvi 1st gen｜能
