@@ -78,3 +78,20 @@
 2026-12-23｜問 steering rack（例如 Toyota Vios NCP93 電動 steering rack，標題寫 100% NEW、1 年保固）是 original 還是 OEM｜是 OEM
 
 2026-12-23｜問 ORI Perodua absorber mounting（標題寫 Alza Myvi Viva Axia Bezza Kelisa Kenari，沒寫 Myvi 第幾代）能不能用在 Myvi 1st gen｜能
+
+
+2026-12-24｜買家買錯車型（例如買了 Alza 避震器、要換成 Myvi）想退換、要求今天處理｜不理，不回覆
+2026-12-24｜買家問有沒有日本牌（NIKKEN）的零件（例如 Myvi 下臂套裝，之前買的是韓國牌）｜有，發 NIKKEN 的商品卡給他
+2026-12-24｜買家說收到的水泵沒有水管接口、原廠有（例如 NIKKEN NKK-WP9105）｜問他是什麼車型
+2026-12-24｜問新款 Alza 有沒有 CVT 油｜問他是不是 Alza 2022 之後的車型
+2026-12-24｜買家選了 Instant Delivery、問為什麼 Shopee 顯示 26/12 才到｜問顧客明天他沒有假期嗎
+2026-12-24｜買家說避震器 mounting 的螺帽鬆、裝不上，要只退 mounting 的錢｜要退款請全套退回；先看他訂單買了什麼、是不是跟 absorber 一起買
+2026-12-24｜Instant Delivery 買家要求重新安排新的 rider｜ok（可以）
+2026-12-24｜買家問已安排運輸的訂單能不能取消｜已經包裝好了，很難再去找包裹（不能取消）
+2026-12-24｜買家傳車牌資料，車型和商品標題的版本不同（例如標題寫 2WD AGZ10，他的是 NX200T AGZ15）｜問他是不是 2WD
+2026-12-24｜買家貨被 rider 拒收（例如漏液）、Shopee 顯示 Delivery failure、問退款有沒有更新｜Shopee 會退款的
+2026-12-24｜問雜牌或原裝零件（例如 Altis 電動 steering rack）有沒有 warranty｜原裝沒有 warranty，我們給店保 15 天罷了
+2026-12-24｜買家問 KYB RS Ultra 避震器 mounting 的橡膠要用力壓才進去、放手會浮起，這樣對不對、有沒有單賣橡膠｜不明白（老闆也不清楚），先不回
+2026-12-24｜買家抱怨訂單（例如 Waja 彈簧）應該昨天出貨卻還沒寄、很生氣｜發 emoji
+2026-12-24｜問 Toyota ATF T-IV 能不能用在 Vios 1.5 E 2014（NCP150）｜可以
+2026-12-24｜買家想下單、問快遞每天幾點來收件｜不確定
