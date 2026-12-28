@@ -109,3 +109,6 @@
 2026-12-28｜問有沒有適合某車（例如 Toyota Hiace KDH200）的 oil filter｜沒有
 2026-12-28｜問今天可不可以出貨、packing cut off 幾點（COD 訂單）｜四點前的訂單今天出貨；COD 要等兩個小時我們才會收到 order
 2026-12-28｜買了 KYB RS Ultra 超過 15 天、裝上後有異音，想 claim warranty｜沒有得 claim
+2026-12-28｜買家問機油是不是新包裝（Packaging baru ke）｜要看哪個 link，包裝新舊裡面的油都一樣
+2026-12-28｜買家問 Honda HCF-2 CVT Fluid 能不能用在某車（例如 Honda Jazz GD3 2005）｜先問買家他的車是 CVT 還是 AT 變速箱，再確認
+2026-12-28｜買家說 Shopee 顯示 Shipped 但包裹還沒收到｜跟著建議：請他看 tracking，仍未到就聯絡 Shopee customer service
