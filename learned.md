@@ -101,3 +101,11 @@
 2026-12-28｜買傳動軸套裝問有沒有另送左右 oil seal｜老闆說沒有請額外選購（注意：先看訂單 variation，寫 FOC OILSEAL 的就已經包含）
 2026-12-28｜買家問訂單被取消後 pickup 為什麼失敗、說沒 stock｜不清楚
 2026-12-28｜KYB 避震器買家要退貨退款、已經裝上並傳 Hello｜沒有 warranty
+
+2026-12-28｜買家問取件失敗（Pickup attempt unsuccessful，SPX 嘗試取件失敗）為什麼｜請買家放心，我們會再安排 rider 取件
+2026-12-28｜問 KYB RS Ultra combo 什麼時候補貨｜暫時不確定補貨時間
+2026-12-28｜買家買了起動馬達（例如 Rusa/Kembara 手排）說型號不合、想退貨（例如 Kembara DVVT）｜看他買的是哪個 link；Kembara DVVT 的起動馬達跟 Myvi 同款
+2026-12-28｜買家嫌出貨太慢、很生氣、已給 1 星評價｜別理
+2026-12-28｜問有沒有適合某車（例如 Toyota Hiace KDH200）的 oil filter｜沒有
+2026-12-28｜問今天可不可以出貨、packing cut off 幾點（COD 訂單）｜四點前的訂單今天出貨；COD 要等兩個小時我們才會收到 order
+2026-12-28｜買了 KYB RS Ultra 超過 15 天、裝上後有異音，想 claim warranty｜沒有得 claim
