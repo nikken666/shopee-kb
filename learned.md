@@ -118,3 +118,17 @@
 2026-12-29｜問 Axia/Bezza 的 N-AXIA LINK 品質｜回「quality ok」（沒有給保修期，保修照 15 天規則）
 2026-12-29｜問 Myvi Lagi Best 1.3 能不能用某顆 starter｜發 Alza 的 starter 商品卡給他（商品庫要找標題有 Alza 的；找不到就問老闆）
 2026-12-29｜買家因「賣家沒回覆」申請取消訂單｜只發一個 emoji（🙏），不要解釋，也不要按同意或拒絕
+
+2026-12-29｜買家要求真人客服（寫 Live agent / No Ai please）｜老闆答：你就是（以店家客服身份回覆）
+2026-12-29｜問 Kia Sportage NB 啟動馬達有沒有 10 齒的（只有 8 齒）｜沒有 10 齒的
+2026-12-29｜買家已買 stabilizer link，問能不能只買 lower arm｜問他什麼車型
+2026-12-29｜KYB RS Ultra 用 1 週漏油要換貨、問保修從哪天算（海運快一個月才到）｜保修從收貨日開始算，已經過了 15 天；KYB 原廠不給 warranty
+2026-12-29｜機油訂單 rider 沒送到、買家說今天沒到要退款｜跟著建議回答：請他問 Shopee customer service 查物流，我們今天也會跟進
+2026-12-29｜問 JCS Japan Myvi sport spring 降低幾 inch｜不清楚
+2026-12-29｜問 3 個產品（Thailand / Malaysia / Japan）哪個推薦、哪個 bush 有 metal｜推薦 JAPAN；哪個 bush 有 metal 不清楚
+2026-12-29｜要 Kancil DENSO 水箱風扇 motor 的 fan blade，系統找不到｜沒有賣
+2026-12-29｜問 Daihatsu Hijet S91RP 能不能用 absorber（系統只找到 S89 和 850）｜不適合
+2026-12-29｜買家說 ATF 機油 1 桶破了並傳了影片｜跟著建議回答：請他提供開箱影片，照退貨流程處理
+2026-12-29｜問 Myvi 手冊用 5w30 或 10w30，可不可以換 10w40｜能
+2026-12-29｜問 Myvi Lagi Best 能不能用某顆 starter，商品庫找不到標題有 Alza 的 starter｜用 SKU 搜尋 NEW ALZA STR（Product 分頁選 SKU 搜尋），發那個 PERODUA MYVI LAGI BEST / ALZA starter 商品卡
+2026-12-29｜KYB 訂單給 1 星、說服務差｜發 emoji
