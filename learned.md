@@ -112,3 +112,9 @@
 2026-12-28｜買家問機油是不是新包裝（Packaging baru ke）｜要看哪個 link，包裝新舊裡面的油都一樣
 2026-12-28｜買家問 Honda HCF-2 CVT Fluid 能不能用在某車（例如 Honda Jazz GD3 2005）｜先問買家他的車是 CVT 還是 AT 變速箱，再確認
 2026-12-28｜買家說 Shopee 顯示 Shipped 但包裹還沒收到｜跟著建議：請他看 tracking，仍未到就聯絡 Shopee customer service
+2026-12-29｜問 Axia/Bezza 的 N-AXIA LINK 品質｜回「quality ok」（沒有給保修期，保修照 15 天規則）
+2026-12-29｜問 Myvi Lagi Best 1.3 能不能用某顆 starter｜發 Alza 的 starter 商品卡給他（商品庫要找標題有 Alza 的；找不到就問老闆）
+2026-12-29｜買家因「賣家沒回覆」申請取消訂單｜只發一個 emoji（🙏），不要解釋，也不要按同意或拒絕
+2026-12-29｜問 Axia/Bezza 的 N-AXIA LINK 品質｜回「quality ok」（沒有給保修期，保修照 15 天規則）
+2026-12-29｜問 Myvi Lagi Best 1.3 能不能用某顆 starter｜發 Alza 的 starter 商品卡給他（商品庫要找標題有 Alza 的；找不到就問老闆）
+2026-12-29｜買家因「賣家沒回覆」申請取消訂單｜只發一個 emoji（🙏），不要解釋，也不要按同意或拒絕
