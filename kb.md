@@ -5,6 +5,8 @@
 
 > **Duoke 網址已經改了（2026-11-25）**：聊天頁是 https://ai.duoke.com/?lang=en#/dk/main/chat ，退款單頁是 https://ai.duoke.com/?lang=en#/dk/main/backlog?id=2 。舊的 web.duoke.com 不再用。
 
+> **⚠️ kb.md 和 learned.md 都要用 Chrome 打開網頁來讀，不要用 WebFetch**：WebFetch 讀不到 kb.md，讀 learned.md 會拿到好幾個星期前的舊檔，看不到老闆的新答案。
+
 ## ⚠️⚠️ 第一重要：回覆前一定要先看完買家之前的訊息
 
 - 點開聊天後，**先往上滑，把這位買家之前的對話全部看完**（我們、其他客服或 AI 之前回過什麼、買家之前問過什麼、有沒有商品卡片、訂單、圖片），**看懂他現在在問什麼，才可以回覆**
@@ -31,12 +33,16 @@
    - 這些買家通常不在時鐘分頁裡：在網頁最上面的搜尋框（左邊寫 Buyer）打買家名字、按 Enter，點對的店，看完聊天紀錄，用買家的語言把答案告訴他。已經告訴過他的就跳過
 2. **每一輪都要做：找出還卡住的買家**（時鐘分頁回完之後做，**全部查完**才去 WhatsApp 問老闆）
    - 點「All」分頁往下捲，看**最近 3 天**的聊天，只看清單上顯示的最後一句就好。清單很長，可以用 javascript_tool 一邊往下捲、一邊記下每一列的文字，再找「sibuk」「busy」「在忙」
+   - ⚠️ javascript_tool 一次最多顯示 **1000 個字**，後面的會不見。列名單時每位只印「日期、買家名字、店名」；看聊天內容時先印**最後 900 個字**（最新的訊息在最後面），看不懂再往前印
    - 最後一句是我們回的「客服在忙」的（BM「Maaf bos, customer service tengah sibuk…」、英文「Sorry boss, our customer service is a bit busy…」、中文「不好意思哦老闆，客服現在在忙…」），就是卡住的買家
-   - **24 小時內已經在 WhatsApp 問過老闆的先跳過**，這一輪剛剛才回「客服在忙」的也不用再算。其他的要**一位一位點進去看，全部看完，不可以只看幾位就停**：
+   - **24 小時內已經在 WhatsApp 問過老闆的先跳過**，這一輪剛剛才回「客服在忙」的也不用再算。其他的**從日期最舊的開始，一位一位點進去看，全部看完，不可以只看幾位就停**：
      - 參考資料或老闆 Lun 已經有答案 → **現在就回答**
      - 還是沒有答案 → **不要再回一次「客服在忙」**，記下來，在 WhatsApp 再問老闆 Lun 一次，題目前面寫「再問」
      - 看不出買家要問什麼 → 問他需要什麼幫忙（「Hi bos 😊 ada apa boleh kami bantu?」）
-   - ⚠️ 到了每小時的 **50 分**還沒查完就停（整點可能要打印，會搶同一個瀏覽器），照樣做完 WhatsApp 和 learned.md，在總結寫下還沒查的買家名字，下一輪會再找到他們
+   - **什麼時候可以停**：全部查完才可以停
+     - 只有早上 6 點多、8 點多、9 點多、11 點多、下午 3 點多那幾輪（星期日加晚上 8 點多）例外，因為下一個整點有別的任務要用同一個瀏覽器：**到了 50 分**還沒查完就停，照樣做完 WhatsApp 和 learned.md
+     - ⚠️ 停之前一定要先看現在幾點（用 current_time），**還沒到 50 分不可以停**，也不可以用猜的
+     - 沒查完的，在總結寫下買家名字，下一輪會再找到他們
 3. **正在退貨退款的買家也一樣要跟進**
 4. 總結要寫跟進了哪幾位卡住的買家
 
@@ -791,6 +797,8 @@
   - BM：「Maaf bos 🙏 order ni x boleh cancel ye. Musim cuti memang lambat sikit, team packing kami tengah kejar. Kalau bos memang tak nak, boleh reject parcel masa sampai ye」
 - **已安排運輸還想取消** → 已經包裝好，很難再去找包裹，不能取消
 - **取件失敗（Pickup attempt unsuccessful）** → 請買家放心，我們會再安排 rider 取件
+- **問「寄了沒」而且有好幾張單** → 在 Order 分頁往下捲，**每一張單的狀態都看過才回答**，說清楚哪一張寄了、哪一張還沒寄。不可以看到一張 Shipped 就說「Dah pos」
+  - BM：「Yang [產品] tu dah pos bos 👍 yang [產品] belum lagi, kami cuba pos secepat mungkin ye 🙏」
 - **Shopee 顯示 Shipped 但還沒收到** → 請他看 tracking；還是沒到就聯絡 Shopee customer service
 - **機油訂單說好今天到卻沒到，要退款** → 請他問 Shopee customer service 查物流，我們今天也會跟進
 - **貨被 rider 拒收（例如漏液）、顯示 Delivery failure，問退款** → Shopee 會退款給他
@@ -1091,4 +1099,10 @@
 - KYB RS Ultra 避震器製造年份 = 今年；ORI Perodua Gearbox Oil Cooler 耐多少度 = 不清楚，是原裝 → 3.48 節
 - Vios NCP93 oil filter 暫時沒有貨；原裝 Alza 後避震器（P-ALZA R）暫時沒貨，已下單的要等 → 3.47 節
 - 沒收到 oil filter、買家說要補 RM6 → 叫他申請退款 RM6，不是讓他補錢 → 第 3 節。退款金額確定是 **RM6**（不是 RM5）
+- 日期：2026-12-30
+
+### 跟進卡住的買家：不可以提早停
+- 12/30 下午 3:33 那輪只看了 2 位就停，寫「到 15:50 停手」，其實才 15:43。改成：停之前一定要看時間；下一個整點沒有別的任務的那幾輪，要全部查完
+- 看聊天內容先印最後 900 個字，不然最新的訊息會被截掉
+- 買家有好幾張單問「寄了沒」，每一張都要看過才回答 → 4.8 節
 - 日期：2026-12-30
