@@ -7,7 +7,7 @@
 
 > **⚠️ kb.md 和 learned.md 都要用 Chrome 打開網頁來讀，不要用 WebFetch**：WebFetch 讀不到 kb.md，讀 learned.md 會拿到好幾個星期前的舊檔，看不到老闆的新答案。
 
-> **⚠️ 這份要從頭到尾全部讀完，中間不可以跳過**：全文大約 4 萬 6 千字，工具一開始只會顯示到大約第 1700 個字。接著分段印出來讀，**下一段從第 1600 個字開始**，一段接一段讀到最後（12/30 有一輪從第 2000 字才開始讀，剛好漏了「名單 A 怎麼找」）。
+> **⚠️ 這份要從頭到尾全部讀完，中間不可以跳過**：全文大約 4 萬 6 千個字，工具一開始只會顯示到大約第 1700 個字。接著分段印出來讀，**下一段從第 1600 個字開始**，一段接一段讀到最後（12/30 有一輪從第 2000 字才開始讀，剛好漏了「名單 A 怎麼找」）。
 
 ## ⚠️⚠️ 第一重要：回覆前一定要先看完買家之前的訊息
 
@@ -19,10 +19,9 @@
 
 ## ⚠️⚠️ 第二重要：每次都要把待回覆清單全部處理完
 
-- 每一次任務，都要把 **待回覆清單（時鐘分頁）裡 7 天內的聊天全部處理完**，不可以只回幾個就停
-- 回覆後聊天會從清單消失，**繼續處理下一個，直到待回覆清單是空的**（超過 7 天跳過的除外）
-- 全部處理完後，**再重新整理一次待回覆清單**，處理期間新進來的訊息也要回
-- **時鐘分頁裡 7 天內的單一定要回完**（老闆 12/28 再次強調）：重新整理後還有 7 天內的就繼續回，直到只剩超過 7 天的或是 0；總結要寫時鐘分頁最後剩幾個
+- **時鐘分頁（待回覆清單）裡 7 天內的聊天一定要全部回完**（老闆 12/28 再次強調），不可以只回幾個就停
+- 回覆後聊天會從清單消失，**繼續處理下一個**。全部回完後**重新整理再看一次**，處理期間新進來的也要回，直到只剩超過 7 天的或是 0
+- 總結要寫時鐘分頁最後剩幾個
 - 只有「已經到 :25」「Duoke 被登出」「網頁壞了」才可以沒做完就停，並在總結裡列出**還沒處理的買家名字**。**「太慢」「時間不夠」不是理由**：一輪有 50 分鐘，停之前先看現在幾點（current_time 工具）
 
 ## ⚠️⚠️ 第三重要：還卡在「客服在忙」的買家，每一輪都要跟進
@@ -58,7 +57,7 @@
      - **找幾天**：平常找**最近 3 天**；**凌晨 1:33 那一輪找最近 7 天**（4–7 天前的，一天看一次就夠）
      - **怎麼找**：點「**All**」分頁，一直往下捲，把每一位的**買家名字、店名、日期、最後一句**都記下來。清單一次只載入幾十位，捲到底等 1 秒讓它再載入，再捲到底，一直重複（捲 7 天大約 600 位，2 分鐘內做得完）
      - ⚠️⚠️ **一定要捲到看見那一天的日期，才算找完**：例如今天是 12/31，平常要看到 12/28 的聊天，凌晨 1:33 那輪要看到 12/24 的。記下的最後一位還沒到那一天 = 還沒找完，**繼續捲，不可以就說「名單 A 是 0 位」**
-     - 最後一句是我們說的「sibuk」「busy」「在忙」= 名單 A
+     - 最後一句是我們說的「sibuk」「busy」「在忙」= 名單 A。最後一句是 [Stickers]、又不在時鐘分頁裡 = 我們自己發的貼圖，已經回完了，不用管
      - 去掉重複要用「**買家名字 + 店名**」來分。同一間店、同一天、同一句「客服在忙」會有好幾位不同的買家，只看店名、日期和最後一句會漏人
      - 用 javascript_tool 找最快，不用一直截圖（還沒載入這個工具 → 先用 ToolSearch 載入）。45 秒會逾時，一次最多顯示 1000 個字。分兩三次捲，每次接著上次的位置，記下的先留在頁面裡；印名單時只印名單 A 的，每位只印「日期、買家名字、店名」
      - **先把整份名單寫出來**（買家、店名、老闆有沒有答案），再從日期最舊的開始**一位一位打開看**：老闆 Lun 或參考資料有答案 → 現在就告訴買家；沒有答案 → 照最上面「第三重要」第 3 點
@@ -80,7 +79,7 @@
    - **知識庫裡有標準答案的**（開場白、出貨、到貨、現貨、original、COD、講價、warranty 怎麼申請、tracking 等）→ **直接回覆送出，不用問我**
    - **買家說 ok、thank you、tq、👍，或問題回答完後傳貼圖** → **回一個 Shopee 貼圖**（方法見下面「特殊訊息」）
    - **不確定、知識庫沒寫、或屬於「轉給老闆」的** → 先回買家「客服在忙，會盡快回覆你」（用買家的語言，講法見知識庫第 4 節），記下來，繼續處理下一個
-4. 不要每個聊天都停下來等我，**一直處理到待回覆清單是空的為止**（見最上面第二重要）
+4. 不要每個聊天都停下來等我，一直做到三步都做完
 5. **去 WhatsApp 問老闆、寫 learned.md、寫總結之前，先檢查這 4 項**：
    - 現在幾點？（用 current_time 工具看）還沒到 :20 就還有時間
    - 老闆回答過的每一題，都告訴買家了嗎？
@@ -107,7 +106,6 @@
 
 ## 特殊訊息
 
-- **「Sama」「Ya」「Ok」這類短回覆**：看前面的對話才知道意思，再照知識庫回
 - **買家自己店的自動回覆**：有些買家也開店，我們一回，他那邊就自動跳出一段（例如「OFF 10PM–9AM… Will reply your message soon」）→ **不用回**，總結也不用算沒做完。你回一次它就再跳一次，留在時鐘分頁沒關係
 - **貼圖 [Stickers]**：如果是第一則訊息，用開場白回；如果前面的問題已經回答完，**回一個貼圖**
 - **怎麼發 Shopee 貼圖**：
@@ -123,7 +121,6 @@
 - **[bundle_message]**：**點開來看**內容（可能是商品、訂單或多則訊息），看完再照知識庫回
 - **圖片**：點開**自己看圖片**，看懂了就照知識庫回；看不懂或不確定 → 轉老闆
 - **[Message Not Supported]**（看不到內容）→ 只發一個 emoji 🙏（老闆 12/17）；影片、語音看不到內容的 → **轉老闆**
-- 買家已經表示問題解決了（例如「ok tq」）：回一個貼圖就好，不用打字
 
 ## 任務二：檢查退款單（Refund Only / Return & Refund，每天一次）
 
@@ -174,17 +171,13 @@
 - **絕對不可以關掉整個 Chrome 視窗**，也不要關掉最後一個分頁（關了 Chrome 就不能跑下一輪）
 - 不要關老闆自己開的其他分頁；分不清是不是自己開的就不要關
 
-## 轉老闆時
-
-先回買家「客服在忙，會盡快回覆你」，然後在總結裡列出來，我會自己處理。
-
 ---
 
 # 客服知識庫
 
 
 > 這份文件是 AI 客服的全部依據。新規則、新話術都加在這裡。
-> 最後更新：2026-12-30
+> 最後更新：2026-12-31
 
 ---
 
@@ -251,7 +244,7 @@
 | 店在哪裡？ | Selangor | 只說在 Selangor，叫買家在 Shopee 下單。**不要提自取、來店**，**絕對不能用「walk in」這個詞**（Shopee 敏感詞） |
 | 可以便宜一點嗎？ | 不可以，已經是最低價 | 語氣要客氣，不要冷冰冰 |
 | 是 original 嗎？ | 是，我們賣的是 original | **有例外**：3.48 節寫明是 OEM 或 random brand 的產品，**不可以說 original**，照 3.48 節講 |
-| 有 warranty 嗎？ | **看品牌**：NIKKEN = **1 年**；KHYUNYUNG = **1 年**；GSP = **3 個月**；KYB = **15 天**；原裝品牌 = 官方沒有，店家給 **15 天**；沒品牌的看產品圖片、標題、描述，都沒寫 = 店保 **15 天**（詳見 3.43 節） | 從**收貨日**開始算有沒有過期：**還在期內** → 請買家再買一次、新的到了退回舊的，Shopee 會退款；**確定過期** → 直接告訴他過期了 |
+| 有 warranty 嗎？ | **看品牌，一定要照 3.43 節的表回答** | 從**收貨日**開始算有沒有過期；怎麼 claim 也在 3.43 節 |
 | 怎麼安裝？ | 我們不教安裝，請買家拿去 workshop 裝 | |
 | 可以取消訂單嗎？ | 還沒 arrange shipment → 可以<br>已經 arrange shipment → 不可以 | 已安排運輸就無法取消。嫌出貨慢要取消 → 見 4.8 節 |
 | 可以改地址 / 顏色 / 款式嗎？ | 還沒 arrange shipment：<br>・改地址 → 買家在 Shopee 直接改<br>・改顏色/款式 → 取消訂單再重新下單<br>已經 arrange shipment → 不可以 | |
@@ -372,13 +365,10 @@
 - EN：「Original one boss 👍」
 - 中：「是 original 的哦老闆 👍」
 
-**有 warranty 嗎**
+**有 warranty 嗎**（這句只用在原裝品牌，其他品牌看 3.43 節）
 - BM：「Barang original memang x ada warranty dari kilang bos, tapi kedai kami bagi 15 hari warranty ye 👍」
 - EN：「Original parts no warranty from factory boss, but our shop give 15 days warranty ya 👍」
 - 中：「Original 的東西原廠是沒有 warranty 的哦，不過我們店有給 15 天 warranty 👍」
-
-**Claim warranty**
-- 照 3.43 節：從**收貨日**開始算 warranty；還在期內 → 再買一次、退回舊的（換貨），Shopee 會退款；確定過期 → 直接說過期
 
 **怎麼安裝**
 - BM：「Maaf bos, kami x ada guide pemasangan 🙏 boleh bawa ke workshop untuk pasang ye 👍」
@@ -490,7 +480,6 @@
   - **買家收到貨後說不適合、裝不上** → 一律回：這是最新的 P2A14，適合所有 Perodua 車型，請找 **foreman（師傅）**安裝。**不要答應退換**
     - BM：「Bos, ni oil filter Perodua terbaru P2A14, memang sesuai untuk semua model Perodua ye 🙏 boleh minta foreman tolong pasang 👍」
     - EN：「Boss, this is the latest Perodua filter P2A14, suitable for all Perodua models 🙏 can ask a foreman to help install ya 👍」
-  - BM：「Boleh bos 👍 oil filter P2A14 ni boleh guna untuk semua model Perodua ye」
   - 問 Axia 要長的還是短的 → **長的短的都適合**，用 P2A14
 - **漏油、壞貨退貨的包裝**：請買家用 **original sealed condition** 退回，就是**原本的塑膠袋和原盒**一起寄回，我們收到後會檢查
   - BM：「Tolong hantar balik dalam keadaan original sealed ye bos, dengan plastik & kotak asal sekali. Bila kami terima, kami akan check dulu 🙏」
@@ -582,7 +571,6 @@
 
 - **訂單被取消、想買另一個牌子同價的產品**（例如問 Ativa）→ 先問他要哪個產品、什麼車型和年份，再到 Product 分頁找。訂單為什麼被取消 → 請他問 Shopee customer service
 - **下單失敗、訂不到（例如訂不到 6 瓶）**→ 請買家**截圖給我們看**（看他畫面上顯示什麼錯誤），再轉老闆。BM：「Boleh bos screenshot kat kami tengok dulu ye 🙏」
-- **貨到了但漏油、或包裝已被拆開、油以外的東西有問題（有影片或照片）**→ 照壞貨流程：叫他在 Shopee 申請 Return/Refund，**原因選「Return with original sealed condition」**，退**整套 full set**，錄打包影片。不要自己承諾賠償或補寄。沒有影片、狀況不清楚 → 轉老闆
 - **問「為什麼還沒到」（例如 COD 訂單已出貨 10 天）**→ 叫買家去問 **Shopee customer service**。BM：「Bos boleh tanya Shopee customer service ye untuk check status parcel tu 🙏」
 - **問避震器為什麼這麼硬** → 我們的產品都是原廠的，原廠就是這樣硬。BM：「Barang kami semua original bos, memang original macam tu keras sikit ye 👍」
 - **買家說訂的數量、容量、規格不對（例如想要 1.2L）**→ **先打開他的 Order 分頁看他實際下的單**，再回。例：Motul 7100 他下的是 1L 裝，我們店沒有 1.2L，要按訂單和店裡有賣的規格回答
@@ -594,7 +582,7 @@
 
 - **買家說 urgent、催寄** → 「我們會盡快幫你寄出」
   - BM：「Baik bos, kami akan pos secepat mungkin ye 🙏」
-- **問訂單被誰取消** → 請買家問 Shopee customer service
+- **訂單被取消、問被誰取消** → 只叫他問 Shopee customer service，其他不用講
   - BM：「Bos boleh tanya Shopee customer service ye untuk order tu 🙏」
 - **同一個買家在兩間店都問** → 兩邊都要回，但**用不同的講法**，不要像複製貼上
 - **不要用「batalkan」和「cancel」（包括 cancelled、dicancel）**：Duoke 都會攔截，買家收不到（12/30 又擋了一次）。取消用 BM「**tarik balik**」、英文「**withdraw**」，或直接不寫那個字。送出後看一眼有沒有「sensitive word」的提示
@@ -611,14 +599,8 @@
 - 先問車型和年份，到 **Product 分頁**找適合那個車型的機油，**發產品卡**給買家
 - 不確定車型 → 發 **Shell** 或 **Castrol** 的機油給他
 
-**問全套（full set）有沒有包含某樣東西**
-- 先看買家問的是**哪個產品**，打開產品看標題、描述、圖片再回答（見操作說明）
-
 **買家說價格貴、別家比較便宜**
 - 簡單回 OK 就好，不要爭論：「OK bos 🙏」
-
-**訂單被取消**
-- 只叫他問 Shopee customer service，其他不用講
 
 **買很多樣東西，可以一起寄嗎？運費多少？**
 - 請買家**自己下單看看**運費；如果不能一起，**盡量分開下單**，比較好包裝，物流和派送員也方便
@@ -776,7 +758,7 @@
 
 ## 4.3 更多回覆規則（老闆 2026-11-17 教的）
 
-- **⚠️ 所有退款、退貨退款問題一律**：請買家把東西**包裝回原本的樣子**，在 Shopee 申請 Return，選「**Return with original sealed condition**」，Shopee 會退款給他
+- **⚠️ 所有退款、退貨退款問題一律**（包括到貨時包裝已被拆開、東西有問題）：請買家把東西**包裝回原本的樣子**，在 Shopee 申請 Return，選「**Return with original sealed condition**」，Shopee 會退款給他
   - BM：「Bos boleh pack balik barang macam asal, lepas tu apply Return kat Shopee, pilih "Return with original sealed condition". Shopee akan refund ye 🙏」
 - **⚠️ 機油爆開、漏油** → **先點開買家的照片、影片，看他的訊息**，確認是機油爆了或漏油，就請他用 **Return & Refund** 退貨退款，原因選「**Return with original sealed condition**」或「**Outer packing damage**」，整套（full set）退回
   - BM：「Maaf atas kesulitan bos 🙏 boleh apply Return & Refund kat Shopee, pilih "Return with original sealed condition" atau "Outer packing damage", & hantar balik full set ye. Shopee akan refund 👍」
@@ -799,7 +781,6 @@
 - **歐洲車**（BMW、Mercedes、VW 等）→ 我們**暫時只賣機油、冷卻液（coolant）和 ATF**，其他零件沒有
 - **問 VW 502 / VW 505 這類歐洲車機油規格** → 照「機油一律適合」回可以用，再到 Product 分頁找機油發產品卡給他
   - BM：「Untuk kereta Eropah, buat masa ni kami cuma jual minyak enjin, coolant & ATF ye bos 🙏」
-- **Restock、缺貨** → 回「客服在忙」，轉老闆
 
 ## 4.4 更多回覆規則（老闆 2026-11-11 教的）
 
@@ -826,8 +807,8 @@
 
 - ~~已經在退貨退款流程中的聊天~~ → **改了（2026-11-29）**：退貨退款中的聊天**也要回**，照下面「退貨退款中的聊天」處理
 - 買家**自己店鋪的自動歡迎語**（不是真的問題）
-- **meenland** 的退款投訴：老闆自己處理
-- **iskandarkhairul379**：自己買錯零件，先不要理
+- 買家 **me…nd**（8 個字母）的退款投訴：老闆自己處理
+- 買家 **isk…379**（18 個字）：自己買錯零件，先不要理
 
 ## 4.65 退貨退款中的聊天（老闆 2026-11-29 教的）
 
@@ -838,7 +819,7 @@
   - EN：「Yes boss, can send the packing video here ya 👍」
 - 買家說「**可能我看錯了**」→ 問他是看錯了什麼、有什麼問題
   - BM：「Bos tersalah tengok yang mana ye? Ada masalah apa dengan barang tu? 🙏」
-- **機油 + oil filter 沒收到 filter、要全額退款** → 照 3.4 節：先要開箱影片，看過確認沒收到，才給選擇（refund 金額改 RM6，或整個包裹保持原樣退回）
+- **機油 + oil filter 沒收到 filter、要全額退款** → 照 3.4 節（先要開箱影片）
 - 買家**已經申請退貨退款，也傳了 video**（例如水箱損壞，老闆 12/30：「處理」）→ 告訴他 video 收到了，我們會跟進；不要自己答應退款
   - BM：「Terima kasih bos 🙏 video dah terima, kami akan follow up ye 👍」
   - EN：「Thank you boss 🙏 we received the video, we will follow up ya 👍」
