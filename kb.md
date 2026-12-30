@@ -26,15 +26,17 @@
 回過「客服在忙」的買家會從時鐘分頁消失，沒有人跟進的話，買家會一直等。所以要自己去找他們（回覆聊天的任務才做，「檢查退款單」的任務不用做）：
 
 1. **每一輪都要做：把老闆 Lun 的答案告訴買家**
-   - 在 WhatsApp 裡老闆 Lun 的對話，看**今天和昨天**你問過的每一題（不是只看上一輪）。老闆已經回答、learned.md 還沒有記的，就是新答案；不確定是不是新的，就去看那位買家的聊天紀錄
+   - 在 WhatsApp 裡老闆 Lun 的對話，看**今天和昨天**你問過的每一題（不是只看上一輪）。老闆已經回答、但 learned.md 和這份資料最後面的「學習紀錄」都還沒有記的，就是新答案；不確定是不是新的，就去看那位買家的聊天紀錄
    - 老闆 Lun 也可能直接寫「買家名字：答案」，一樣去回那位買家
    - 這些買家通常不在時鐘分頁裡：在網頁最上面的搜尋框（左邊寫 Buyer）打買家名字、按 Enter，點對的店，看完聊天紀錄，用買家的語言把答案告訴他。已經告訴過他的就跳過
-2. **只有下午 2 點多那一輪要做：找出還卡住的買家**（時鐘分頁回完之後做）
-   - 點「All」分頁往下捲，看**最近 3 天**的聊天，只看清單上顯示的最後一句就好
-   - 最後一句是我們回的「客服在忙」的（BM「Maaf bos, customer service tengah sibuk…」、英文「Sorry boss, our customer service is a bit busy…」、中文「不好意思哦老闆，客服現在在忙…」）→ 點進去看買家在問什麼：
+2. **每一輪都要做：找出還卡住的買家**（時鐘分頁回完之後做，**全部查完**才去 WhatsApp 問老闆）
+   - 點「All」分頁往下捲，看**最近 3 天**的聊天，只看清單上顯示的最後一句就好。清單很長，可以用 javascript_tool 一邊往下捲、一邊記下每一列的文字，再找「sibuk」「busy」「在忙」
+   - 最後一句是我們回的「客服在忙」的（BM「Maaf bos, customer service tengah sibuk…」、英文「Sorry boss, our customer service is a bit busy…」、中文「不好意思哦老闆，客服現在在忙…」），就是卡住的買家
+   - **24 小時內已經在 WhatsApp 問過老闆的先跳過**，這一輪剛剛才回「客服在忙」的也不用再算。其他的要**一位一位點進去看，全部看完，不可以只看幾位就停**：
      - 參考資料或老闆 Lun 已經有答案 → **現在就回答**
      - 還是沒有答案 → **不要再回一次「客服在忙」**，記下來，在 WhatsApp 再問老闆 Lun 一次，題目前面寫「再問」
-   - 這一輪剛剛才回「客服在忙」的不用再算
+     - 看不出買家要問什麼 → 問他需要什麼幫忙（「Hi bos 😊 ada apa boleh kami bantu?」）
+   - 真的查不完 → 在總結寫下還沒查的買家名字，下一輪會再找到他們
 3. **正在退貨退款的買家也一樣要跟進**
 4. 總結要寫跟進了哪幾位卡住的買家
 
@@ -428,6 +430,8 @@
   - **影片看不出來、或影片裡其實有 filter** → 不要給退款選項，回「客服在忙」，轉老闆
   - **買家已經在 Shopee 申請了全額退款**（不是 RM6）→ 請他**把退款金額改成 RM6**（只退 oil filter），不然就整套保持原樣退貨（每天退款單檢查時也會處理，見操作說明任務二）
     - BM：「Bos, untuk oil filter yang tak sampai, boleh tukar amount refund kepada RM6 je ye 🙏 kalau nak full refund, kena return semua barang macam asal」
+  - **買家說要自己補 RM6 給我們** → 不用他補錢，叫他在 Shopee 申請 refund RM6（老闆 2026-12-30）
+    - BM：「Bos tak perlu tambah duit ye 🙏 boleh apply refund RM6 kat Shopee untuk oil filter tu」
 - **油類（機油、ATF 等液體）寄東馬（Sabah、Sarawak）只能走 sea shipping**，通常 15 天以上
 - **Motul 瓶蓋有沒有 QR code / barcode 可以掃**：**法國製造**的瓶蓋**沒有 QR code，只有 SIRIM 標籤**；**越南製造**的瓶蓋才有 QR code。兩種都是正品 Motul
   - BM：「Motul buatan France memang tak ada QR code kat penutup bos, cuma ada label SIRIM. Yang ada QR code tu buatan Vietnam. Dua-dua original ye 👍」
@@ -494,6 +498,8 @@
 
 - **⚠️ Warranty 從「收貨日」開始算，不是下單日**（東馬海運可能要走快一個月，一定要看他哪天收到貨）
 - **KYB**：原廠不給 warranty，只有店保 15 天。超過 15 天才說有異音、漏油 → 不能 claim。已經裝上去才想退貨退款 → 沒有 warranty
+- **NIKKEN 避震器還在 1 年保固內，買家說漏油** → 先請他發 video 給我們看，看了再照下面的方式 claim（老闆 2026-12-30）
+  - BM：「Maaf bos 🙏 boleh hantar video absorber yang bocor tu dulu ye, kami check 👍」
 - **KYB RS Ultra 套裝過了保固，想只買一支** → 不能單買
 - **Axia / Bezza 的 N-AXIA LINK** → 品質回「quality ok」，warranty 照 15 天
 
@@ -657,6 +663,8 @@
 | NIKKEN Vanette 起動馬達 | 有這個品牌，但比較貴，我們不賣 | 2026-12-20 |
 | Kia Sportage NB 起動馬達 10 齒 | 沒有，只有 8 齒 | 2026-12-29 |
 | Kancil DENSO 水箱風扇的 fan blade | 沒有 | 2026-12-29 |
+| Toyota Vios NCP93 oil filter | 暫時沒有貨 | 2026-12-30 |
+| 原裝 Perodua Alza 後避震器（SKU P-ALZA R），已經下單的問為什麼還沒寄 | 暫時沒貨，要等（補貨後這條就不算） | 2026-12-30 |
 | NIKKEN（日本牌）Myvi 下臂套裝 | 有，發 NIKKEN 的產品卡 | 2026-12-24 |
 | KYB RS Ultra 不含 bearing 的套裝 | 沒有，套裝都是 Alza type（含 bearing）。建議買 1 set（前 + 後），再另外買別的 absorber mounting | 2026-12-18 |
 | KYB RS Ultra 什麼時候補貨 | 暫時不確定 | 2026-12-28 |
@@ -677,6 +685,8 @@
 | Kancil 前下臂是不是 TRW Taiwan | 不是 | 2026-12-22 |
 | NIKKEN 避震器是不是日本製 | 是，日本製（買家要證明 → 問老闆） | 2026-12-20 |
 | Castrol Magnatec 10W-40 哪裡製造 | 不清楚 | 2026-12-20 |
+| KYB RS Ultra 避震器是哪一年製造的（manufacturing year） | 今年 | 2026-12-30 |
+| ORI Perodua Gearbox Oil Cooler 耐多少度 | 不清楚；是原裝 | 2026-12-30 |
 | JCS Japan Myvi sport spring 會降幾 inch | 不清楚 | 2026-12-29 |
 | Thailand / Malaysia / Japan 三款推薦哪個 | 推薦 JAPAN；哪個 bush 有 metal 不清楚 | 2026-12-29 |
 
@@ -1067,10 +1077,17 @@
 - 有些產品是 OEM 或 random brand，不可以說 original → 第 3 節、3.48 節
 - 出貨、物流、取消 → 4.8 節（新）；先問清楚 / 只發 emoji / 不用回 → 4.9 節（新）
 - 買家要真人客服：老闆答「你就是」→ 照客服身份回答，但不可以說自己是真人
-- ⚠️ 等老闆確認：①沒收到 oil filter 退 RM5 還是 RM6（11/29 改成 RM6，12/18 又回 RM5；確認前用 RM6）②Toyota CVT Fluid FE 能不能用在 Alza 2022（之前寫「不是 CVT」，但 Alza 2022 是 D-CVT）
+- ⚠️ 等老闆確認：Toyota CVT Fluid FE 能不能用在 Alza 2022（之前寫「不是 CVT」，但 Alza 2022 是 D-CVT）
 - 日期：2026-12-30
 
 ### 加一步：跟進卡在「客服在忙」的買家
-- 老闆同意加進知識庫：回過「客服在忙」的買家要有人跟進。每一輪都把老闆新回答的答案告訴買家；每天下午 2 點多那一輪再找出最近 3 天還卡住的，能答的直接答，不能答的在 WhatsApp 再問老闆一次（寫「再問」）；正在退貨退款的也要跟進（已加進 duoke-operator.md「第三重要」）
+- 老闆同意加進知識庫：回過「客服在忙」的買家要有人跟進。每一輪都把老闆新回答的答案告訴買家，再找出最近 3 天還卡住的，能答的直接答，不能答的在 WhatsApp 再問老闆一次（寫「再問」，24 小時內問過的不再問）；正在退貨退款的也要跟進（已加進 duoke-operator.md「第三重要」）
 - 順便改掉舊的「退貨退款中的聊天不回」（老闆 2026-11-29 已經改成要回）
+- 日期：2026-12-30
+
+### 12/30 老闆在 WhatsApp 的回答（從 learned.md 整理）
+- NIKKEN 避震器保固內漏油 → 先請買家發 video → 3.43 節
+- KYB RS Ultra 避震器製造年份 = 今年；ORI Perodua Gearbox Oil Cooler 耐多少度 = 不清楚，是原裝 → 3.48 節
+- Vios NCP93 oil filter 暫時沒有貨；原裝 Alza 後避震器（P-ALZA R）暫時沒貨，已下單的要等 → 3.47 節
+- 沒收到 oil filter、買家說要補 RM6 → 叫他申請退款 RM6，不是讓他補錢 → 第 3 節。退款金額確定是 **RM6**（不是 RM5）
 - 日期：2026-12-30
