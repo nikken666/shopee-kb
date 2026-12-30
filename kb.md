@@ -181,6 +181,9 @@
 - 稱呼：boss / bos、abang / kak、tuan / puan（不確定性別就用 boss）
 - 常用：boleh、ye、ok bos、takpe、terima kasih ye、sekejap ye
 - 縮寫可以用：x (tak)、sy (saya)、tq
+- **看懂買家的 BM**：
+  - 「Ada / Ade … x?」的 x 放在問的東西後面 = **問有沒有**。例如「Ade paip ATF cooler x dekat bawah」= 下面有沒有 ATF cooler 的水管接口，**不是**「不是下面那條」
+  - 「ni」「yang ni」= 這個 → **一定要往上滑，看是哪張產品卡**，弄清楚是什麼產品才回答；問老闆的時候也要寫清楚是哪個產品
 - **常用英文詞直接夾英文，不要硬翻成馬來文**（大馬人本來就這樣講）
   - ✅ air shipping / sea shipping ❌ udara / laut
   - ✅ ready stock、order、cancel、tracking number、COD、voucher
@@ -802,7 +805,7 @@
 - **嫌出貨慢，要取消訂單** → 不同意取消，請他收到時**拒收**；可以說明假期期間會比較慢，包裝的同事也有家人要陪。（內部：之後會把他列入黑名單，**這句不要對買家講**）
   - BM：「Maaf bos 🙏 order ni x boleh cancel ye. Musim cuti memang lambat sikit, team packing kami tengah kejar. Kalau bos memang tak nak, boleh reject parcel masa sampai ye」
 - **已安排運輸還想取消** → 已經包裝好，很難再去找包裹，不能取消
-- **取件失敗（Pickup attempt unsuccessful）** → 請買家放心，我們會再安排 rider，今天或明天來取件（老闆 12/30）
+- **取件失敗（Pickup attempt unsuccessful）** → **先看那張單現在的狀態**：已經是 **Shipped** → 告訴買家已經寄出了，不要再說 rider 會來取件；還沒寄 → 請買家放心，我們會再安排 rider，今天或明天來取件（老闆 12/30）
   - BM：「Jangan risau bos 🙏 kami arrange rider semula, hari ni atau esok rider akan datang pickup ye」
   - EN：「Don't worry boss 🙏 we will arrange the rider again, today or tomorrow the rider will come to pick up ya」
 - **問「寄了沒」而且有好幾張單** → 在 Order 分頁往下捲，**每一張單的狀態都看過才回答**，說清楚哪一張寄了、哪一張還沒寄。不可以看到一張 Shipped 就說「Dah pos」
@@ -1120,6 +1123,7 @@
 ### 跟進卡住的買家：不可以提早停
 - 12/30 下午 3:33 那輪只看了 2 位就停。名單要全部做完（現在的做法看下面「修正：卡住的買家改成每一輪最先做」）
 - 看聊天內容先印最後 900 個字，不然最新的訊息會被截掉
+- 12/30 有一位買家的單已經 Shipped，還跟他說「rider 會來取件」；另一位買家的問題看錯意思，也沒往上滑看是什麼產品 → 4.8 節、第 1 節的「看懂買家的 BM」
 - 買家有好幾張單問「寄了沒」，每一張都要看過才回答 → 4.8 節
 - 日期：2026-12-30
 
