@@ -132,3 +132,6 @@
 2026-12-29｜問 Myvi 手冊用 5w30 或 10w30，可不可以換 10w40｜能
 2026-12-29｜問 Myvi Lagi Best 能不能用某顆 starter，商品庫找不到標題有 Alza 的 starter｜用 SKU 搜尋 NEW ALZA STR（Product 分頁選 SKU 搜尋），發那個 PERODUA MYVI LAGI BEST / ALZA starter 商品卡
 2026-12-29｜KYB 訂單給 1 星、說服務差｜發 emoji
+
+2026-12-30｜買家問 Perodua 原廠 stockist 的商品（例如 Perodua 下臂 + stabilizer link + bush 套裝）是 Genuine 還是 OEM/copy｜Genuine
+2026-12-30｜買家問 ATF（例如 Perodua ATF）有沒有送 mileage sticker｜買 4 瓶以上才送
