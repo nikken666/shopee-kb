@@ -55,8 +55,8 @@
 1. 打開 Duoke 聊天頁面（https://ai.duoke.com/?lang=en#/dk/main/chat）。**照順序做三步，做完一步才做下一步，三步都做完才可以結束**：
    - **第一步：把老闆 Lun 剛回答的答案告訴買家**。在網頁最上面的搜尋框打買家名字、按 Enter，點對的店，每一題都要告訴（做法見最上面「第三重要」）。老闆沒有新答案 → 接著做**第二步**，不是第三步
    - **第二步：名單 A = 還卡在「客服在忙」的買家**。他們**不在**時鐘分頁裡，不去找就永遠沒有人回他們，所以**點時鐘分頁之前一定要先做這一步**。**找法**：
-     - 點「**All**」分頁，一直往下捲，把**最近 7 天**每一位的**買家名字、店名、日期、最後一句**都記下來（7 天大約 700 位）。清單一次只載入幾十位，捲到底等 1 秒讓它再載入，再捲到底，一直重複（12/30 晚上 8:33 那輪這樣做，不到 1 分鐘就捲了 10 天）
-     - ⚠️⚠️ **一定要捲到看見 7 天前的日期，才算找完**：例如今天是 12/30，就要看到 12/23 的聊天。記下的最後一位還沒到那一天 = 還沒找完，**繼續捲，不可以就說「名單 A 是 0 位」**（12/30 晚上 7:33 那輪只捲到第 100 位就停，漏了 5 位）
+     - 點「**All**」分頁，一直往下捲，把**最近 7 天**每一位的**買家名字、店名、日期、最後一句**都記下來（7 天大約 700 位）。清單一次只載入幾十位，捲到底等 1 秒讓它再載入，再捲到底，一直重複（捲 10 天不用 1 分鐘）
+     - ⚠️⚠️ **一定要捲到看見 7 天前的日期，才算找完**：例如今天是 12/30，就要看到 12/23 的聊天。記下的最後一位還沒到那一天 = 還沒找完，**繼續捲，不可以就說「名單 A 是 0 位」**
      - 最後一句是我們說的「sibuk」「busy」「在忙」= 名單 A
      - 去掉重複要用「**買家名字 + 店名**」來分。同一間店、同一天、同一句「客服在忙」會有好幾位不同的買家，只看店名、日期和最後一句會漏人
      - 用 javascript_tool 找最快，不用一直截圖（還沒載入這個工具 → 先用 ToolSearch 載入）。45 秒會逾時，一次最多顯示 1000 個字。分兩三次捲，每次接著上次的位置，記下的先留在頁面裡；印名單時只印名單 A 的，每位只印「日期、買家名字、店名」
@@ -479,7 +479,7 @@
     - BM：「Bos tak perlu tambah duit ye 🙏 boleh apply refund RM6 kat Shopee untuk oil filter tu」
   - **買家不想申請退款，要我們單獨補寄 oil filter** → 沒辦法單獨補寄（老闆 2026-12-30），還是申請 refund RM6，或整套保持原樣退回
     - BM：「Maaf bos 🙏 kami x boleh pos oil filter berasingan ye. Bos boleh apply refund RM6 kat Shopee untuk oil filter tu, atau pack balik semua macam asal & return full set 👍」
-- **油類（機油、ATF 等液體）寄東馬（Sabah、Sarawak）只能走 sea shipping**，通常 15 天以上
+- **油類（機油、ATF、冷卻液 coolant 等液體）寄東馬（Sabah、Sarawak）只能走 sea shipping**，通常 15 天以上；普通零件可以正常寄
 - **Motul 瓶蓋有沒有 QR code / barcode 可以掃**：**法國製造**的瓶蓋**沒有 QR code，只有 SIRIM 標籤**；**越南製造**的瓶蓋才有 QR code。兩種都是正品 Motul
   - BM：「Motul buatan France memang tak ada QR code kat penutup bos, cuma ada label SIRIM. Yang ada QR code tu buatan Vietnam. Dua-dua original ye 👍」
 - **⚠️ Perodua oil filter**：我們賣的是**最新的 Perodua filter P2A14，適合所有 Perodua 車型**（Alza、Myvi 各代包括 G3、Axia、Bezza、Aruz、Ativa、Kancil、Viva、Kelisa、Kenari、Kembara 等）
@@ -523,7 +523,6 @@
 
 - **買家想重新下單、要換新的（replacement）** → 我們不直接換新，**一律要先 Return**：在 Shopee 申請 Return/Refund，整套（full set）寄回，Shopee 退款後再自己重新下單
   - BM：「Bos, untuk tukar barang kena buat Return dulu ye 🙏 apply Return/Refund kat Shopee, hantar balik full set, lepas Shopee refund bos boleh order semula 👍」
-- **漏油、壞貨退貨** → 叫買家選「**Return with original sealed condition**」申請退貨退款
 - **一套好幾瓶油只爆 1 瓶，買家要求只賠 1 瓶**（例如 Perodua ATF 4 瓶）→ 要 **return full set** 才能退款
 - **只想退其中一樣**（例如避震器套裝的 mounting 螺帽鬆，只要退 mounting 的錢）→ 先看他的 Order 買了什麼、是不是跟 absorber 一起買的；要退款就要**整套退回**
 - **寄錯貨，但買家想直接留下來用** → 可以，請他**補差價**。金額每次都要先問老闆；付款一樣只能走 Shopee，不可以叫他在 Shopee 以外轉帳
@@ -596,13 +595,9 @@
   - BM：「Baik bos, kami akan pos secepat mungkin ye 🙏」
 - **問訂單被誰取消** → 請買家問 Shopee customer service
   - BM：「Bos boleh tanya Shopee customer service ye untuk order tu 🙏」
-- **只傳商品卡片、沒問問題** → 回歡迎語，問車型和年份，或有什麼可以幫忙
-- **退貨要退全套**，不能只退濾芯
-- **冷卻液（coolant）**跟機油一樣，寄 Sabah/Sarawak 只能走 sea shipping；普通零件可以正常寄
 - **同一個買家在兩間店都問** → 兩邊都要回，但**用不同的講法**，不要像複製貼上
 - **不要用「batalkan」和「cancel」（包括 cancelled、dicancel）**：Duoke 都會攔截，買家收不到（12/30 又擋了一次）。取消用 BM「**tarik balik**」、英文「**withdraw**」，或直接不寫那個字。送出後看一眼有沒有「sensitive word」的提示
 - **Duoke 會攔截一模一樣的文字**：同一句範本連續發給很多買家會被擋。每次發送都要**稍微改寫**（換順序、換幾個字），意思不變就好
-- **買家說 ok、thank you、tq 或傳貼圖（問題已經回答完）** → **回一個 Shopee 貼圖**，不用打字（發法見操作指令「特殊訊息」）
 
 ## 3.46 常見問題（老闆 2026-11-07 回答）
 
@@ -721,6 +716,7 @@
 | NIKKEN（日本牌）Myvi 下臂套裝 | 有，發 NIKKEN 的產品卡 | 2026-12-24 |
 | NIKKEN Myvi D20N 下臂 + link + bush 套裝，已經有 link，問能不能只買 lower arm | 老闆說**先不理**：不用回，也不用再問老闆 | 2026-12-30 |
 | 原裝 brake shoe（鼓式剎車片，例如 Myvi Gen3） | 沒有，暫時沒有這個貨 | 2026-12-30 |
+| Toyota Vios（2017）引擎腳膠 engine mounting | 有。先告訴買家有，是哪一款等老闆 Lun 再告訴我們（老闆說 12/31 給） | 2026-12-30 |
 | KYB RS Ultra 不含 bearing 的套裝 | 沒有，套裝都是 Alza type（含 bearing）。建議買 1 set（前 + 後），再另外買別的 absorber mounting | 2026-12-18 |
 | KYB RS Ultra 什麼時候補貨 | 暫時不確定 | 2026-12-28 |
 
@@ -743,6 +739,7 @@
 | KYB RS Ultra 避震器是哪一年製造的（manufacturing year） | 今年 | 2026-12-30 |
 | ORI Perodua Gearbox Oil Cooler 耐多少度 | 不清楚；是原裝 | 2026-12-30 |
 | ORI Perodua Gearbox Oil Cooler 大概可以用多少公里 | 大概 80k km | 2026-12-30 |
+| 買家說原裝的 Perodua gearbox oil cooler 應該有兩條線，懷疑不是原裝 | 老闆說**先不理**：不用回，也不用再問老闆 | 2026-12-30 |
 | ORI Toyota Long Life Coolant（SKU TYC）是不是 1 公升 | 是，1L | 2026-12-30 |
 | KHYUNYUNG absorber mounting 質量能不能跟 KYB 比 | 不清楚，只說這個牌子有 1 年 warranty，不要比較 | 2026-12-30 |
 | ORI Perodua Gearbox Oil Cooler 要看原廠盒子照片、part number，問是 Genuine 還是 ACM | 只發一個 emoji 🙏（老闆決定） | 2026-12-30 |
@@ -794,7 +791,6 @@
   4. **我們寄錯** → 請他包裝回原本的樣子，在 Shopee 申請退貨
 - **包裝問題、收到時外箱破損** → 道歉，說我們會改進；有時 SPX 運送途中會弄壞包裹，我們也不希望買家收到有損壞的產品
   - BM：「Maaf atas kesulitan bos 🙏 kami akan tambah baik packing kami. Kadang-kadang parcel rosak masa penghantaran, kami pun tak nak bos terima barang yang rosak」
-- **買家催單、很急** → 「我們會盡快寄出」
 - **Voucher** → 有些產品有 voucher，請買家看產品頁上有沒有
   - BM：「Ada sesetengah produk ada voucher bos, boleh check kat page produk ye 👍」
 - **換 drive shaft** → 先看買家問的是哪個產品；**通常換 drive shaft 都建議一起換 oil seal**
@@ -808,7 +804,7 @@
 
 - **SPayLater 什麼時候開始還款、分期怎麼還** → 這是 **Shopee 負責的，不是賣家**，請買家問 Shopee
   - BM：「Untuk SPayLater, bos boleh tanya terus Shopee customer service ye, itu Shopee yang uruskan 🙏」
-- **買家只傳訂單卡或商品卡，沒說要問什麼** → 問他有什麼問題
+- **買家只傳訂單卡或商品卡，沒說要問什麼** → 回歡迎語，問他有什麼問題、什麼車型和年份
   - BM：「Hi bos 😊 ada apa boleh kami bantu untuk order ni?」
 - **買家的車和他發來的產品不同牌子**（例如 Perodua Bezza 的車，卻發來 Toyota ATF 的產品卡）→ 不要只說不適合，到 **Product 分頁**搜尋**他車子品牌的產品**（例如「Perodua ATF」），**發適合的產品卡**給他
   - BM：「Untuk Bezza bos boleh guna ATF Perodua ni ye 👍」（再附上產品卡）
