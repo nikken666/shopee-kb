@@ -97,6 +97,7 @@
 ## 特殊訊息
 
 - **「Sama」「Ya」「Ok」這類短回覆**：看前面的對話才知道意思，再照知識庫回
+- **買家自己店的自動回覆**：有些買家也開店，我們一回，他那邊就自動跳出一段（例如「OFF 10PM–9AM… Will reply your message soon」）→ **不用回**，總結也不用算沒做完。你回一次它就再跳一次，留在時鐘分頁沒關係
 - **貼圖 [Stickers]**：如果是第一則訊息，用開場白回；如果前面的問題已經回答完，**回一個貼圖**
 - **怎麼發 Shopee 貼圖**：
   1. 點輸入框上方**第一個笑臉圖示**
@@ -205,6 +206,7 @@
 - 常用：boleh、ye、ok bos、takpe、terima kasih ye、sekejap ye
 - 縮寫可以用：x (tak)、sy (saya)、tq
 - **看懂買家的 BM**：
+  - 「Ni … ke」「saya punya yang lama … type」（這個是 … 嗎？我舊的是 … 款）= 在問我們寄的是**哪一種款式**，能不能跟舊的換，不是說東西壞了 → 看標題和 variation；沒寫就在 WhatsApp 問老闆 Lun，寫清楚車型、SKU、買家舊的是哪一種
   - 「Ada / Ade … x?」的 x 放在問的東西後面 = **問有沒有**。例如「Ade paip ATF cooler x dekat bawah」= 下面有沒有 ATF cooler 的水管接口，**不是**「不是下面那條」
   - 「ni」「yang ni」= 這個 → **一定要往上滑，看是哪張產品卡**，弄清楚是什麼產品才回答；問老闆的時候也要寫清楚是哪個產品
 - **常用英文詞直接夾英文，不要硬翻成馬來文**（大馬人本來就這樣講）
@@ -850,6 +852,8 @@
   - BM：「Jangan risau bos 🙏 kami arrange rider semula, hari ni atau esok rider akan datang pickup ye」
   - EN：「Don't worry boss 🙏 we will arrange the rider again, today or tomorrow the rider will come to pick up ya」
 - **問「寄了沒」而且有好幾張單** → 在 Order 分頁往下捲，**每一張單的狀態都看過才回答**，說清楚哪一張寄了、哪一張還沒寄。不可以看到一張 Shipped 就說「Dah pos」
+  - 買家備註或聊天裡說買了幾件，就要**找到幾張單**才算看完（例如備註寫「order 3 item separately」= 有 3 張單，只看到 2 張就繼續往下捲）
+  - 買家今天已經說過是哪一件還沒寄（例如 absorber）→ 往上看對話，**直接回答那一件，不可以再問他是哪一件**
   - BM：「Yang [產品] tu dah pos bos 👍 yang [產品] belum lagi, kami cuba pos secepat mungkin ye 🙏」
 - **Shopee 顯示 Shipped 但還沒收到** → 請他看 tracking；還是沒到就聯絡 Shopee customer service
 - **機油訂單說好今天到卻沒到，要退款** → 請他問 Shopee customer service 查物流，我們今天也會跟進
