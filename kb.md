@@ -781,7 +781,7 @@
 買家問到**表上有的** → 直接回答；**表上沒有的** → 先問產品和車型年份，再轉老闆。
 
 | 產品 | 車型 | 年份 | 適合？ |
-|---|---|---|--- |
+|---|---|---|---|
 | GSP Kembara / Kembara DVVT drive shaft | Perodua Kembara 1.3 manual | 2000 | ✅ 可以用（老闆確認） |
 | Toyota ATF WS | Toyota Camry ACV40 | 2008 | ✅ 可以用（老闆確認） |
 | Honda ATF DW-1 | Honda Civic FD | 2007 | ✅ 可以用（老闆確認） |
@@ -816,7 +816,7 @@
 ## 3.47 有沒有賣
 
 | 買家問 | 答案 |
-|---|--- |
+|---|---|
 | 15W-40 機油 | 沒有這個規格 |
 | Proton 牌 semi synthetic 機油 | Proton 只有 fully synthetic 5W-30；Shell HX7 也可以用 |
 | Mercedes MB326 premix 冷卻液 | 沒有；有 MB325.6 紅色冷卻液 |
@@ -842,7 +842,7 @@
 ## 3.48 產品規格、品牌、產地
 
 | 買家問 | 答案 |
-|---|--- |
+|---|---|
 | 有沒有附某個配件（例如傳動軸的 ABS gear） | **以產品圖片為準**，圖片有什麼就附什麼 |
 | 傳動軸套裝有沒有送左右 oil seal | 看訂單的 variation：寫 **FOC OILSEAL** 的已經包含；沒寫的要另外買 |
 | 引擎腳膠（例如 Myvi P-ALZA MANUAL ENG MTG REAR）有沒有附 bracket | 沒有，不附 bracket |
