@@ -15,7 +15,7 @@
 - **只看最後一則訊息就回，是絕對不允許的**。很多短訊息（「Code」「ok」「Sama」「Boss..?」「Kecil ni」）要靠前面的對話才看得懂
 - 看前面對話要確認：①這個問題**是不是已經回答過**（回答過就不要重複）②**是不是已經在退貨退款流程**（是也要回，照知識庫 4.65 節）③**有沒有已經發過開場白**（發過就不要再發）④買家問的是**哪個產品**、什麼車型和年份
 - 如果對話很長，至少往上看到**今天最早的訊息**，以及**最近一次我們的回覆**
-- 看完還是看不懂他在問什麼 → **問買家想問什麼，請他說清楚一點**（老闆 12/30），不要亂猜，也不要只回「客服在忙」
+- 看完還是看不懂他在問什麼 → **問買家想問什麼，請他說清楚一點**，不要亂猜，也不要只回「客服在忙」
 
 ## ⚠️⚠️ 第二重要：每次都要把待回覆清單全部處理完
 
@@ -477,9 +477,9 @@
   - **影片看不出來、或影片裡其實有 filter** → 不要給退款選項，回「客服在忙」，轉老闆
   - **買家已經在 Shopee 申請了全額退款**（不是 RM6）→ 請他**把退款金額改成 RM6**（只退 oil filter），不然就整套保持原樣退貨（每天退款單檢查時也會處理，見操作說明任務二）
     - BM：「Bos, untuk oil filter yang tak sampai, boleh tukar amount refund kepada RM6 je ye 🙏 kalau nak full refund, kena return semua barang macam asal」
-  - **買家說要自己補 RM6 給我們** → 不用他補錢，叫他在 Shopee 申請 refund RM6（老闆 2026-12-30）
+  - **買家說要自己補 RM6 給我們** → 不用他補錢，叫他在 Shopee 申請 refund RM6
     - BM：「Bos tak perlu tambah duit ye 🙏 boleh apply refund RM6 kat Shopee untuk oil filter tu」
-  - **買家不想申請退款，要我們單獨補寄 oil filter** → 沒辦法單獨補寄（老闆 2026-12-30），還是申請 refund RM6，或整套保持原樣退回
+  - **買家不想申請退款，要我們單獨補寄 oil filter** → 沒辦法單獨補寄，還是申請 refund RM6，或整套保持原樣退回
     - BM：「Maaf bos 🙏 kami x boleh pos oil filter berasingan ye. Bos boleh apply refund RM6 kat Shopee untuk oil filter tu, atau pack balik semua macam asal & return full set 👍」
 - **油類（機油、ATF、冷卻液 coolant 等液體）寄東馬（Sabah、Sarawak）只能走 sea shipping**，通常 15 天以上；普通零件可以正常寄
 - **Motul 瓶蓋有沒有 QR code / barcode 可以掃**：**法國製造**的瓶蓋**沒有 QR code，只有 SIRIM 標籤**；**越南製造**的瓶蓋才有 QR code。兩種都是正品 Motul
@@ -546,7 +546,7 @@
 
 - **⚠️ Warranty 從「收貨日」開始算，不是下單日**（東馬海運可能要走快一個月，一定要看他哪天收到貨）
 - **KYB**：原廠不給 warranty，只有店保 15 天。超過 15 天才說有異音、漏油 → 不能 claim。已經裝上去才想退貨退款 → 沒有 warranty
-- **NIKKEN 避震器還在 1 年保固內，買家說漏油** → 先請他發 video 給我們看，看了再照下面的方式 claim（老闆 2026-12-30）
+- **NIKKEN 避震器還在 1 年保固內，買家說漏油** → 先請他發 video 給我們看，看了再照下面的方式 claim
   - BM：「Maaf bos 🙏 boleh hantar video absorber yang bocor tu dulu ye, kami check 👍」
 - **KYB RS Ultra 套裝過了保固，想只買一支** → 不能單買
 - **Axia / Bezza 的 N-AXIA LINK** → 品質回「quality ok」，warranty 照 15 天
@@ -830,10 +830,10 @@
 - 買家說「**可能我看錯了**」→ 問他是看錯了什麼、有什麼問題
   - BM：「Bos tersalah tengok yang mana ye? Ada masalah apa dengan barang tu? 🙏」
 - **機油 + oil filter 沒收到 filter、要全額退款** → 照 3.4 節（先要開箱影片）
-- 買家**已經申請退貨退款，也傳了 video**（例如水箱損壞，老闆 12/30：「處理」）→ 告訴他 video 收到了，我們會跟進；不要自己答應退款
+- 買家**已經申請退貨退款，也傳了 video**（例如水箱損壞）→ 告訴他 video 收到了，我們會跟進；不要自己答應退款
   - BM：「Terima kasih bos 🙏 video dah terima, kami akan follow up ye 👍」
   - EN：「Thank you boss 🙏 we received the video, we will follow up ya 👍」
-- 買家問「**退回去的貨你們收到了嗎？**」（老闆 12/30：「你去看看」）→ 看右邊 Order 的退貨狀態。寫 **In Validation** = 等我們檢查退回來的貨 → 告訴買家還在檢查，並在 WhatsApp 告訴老闆：買家名字、店名、Return Number、退款金額、剩下多少時間，請老闆找出那包貨檢查
+- 買家問「**退回去的貨你們收到了嗎？**」→ 看右邊 Order 的退貨狀態。寫 **In Validation** = 等我們檢查退回來的貨 → 告訴買家還在檢查，並在 WhatsApp 告訴老闆：買家名字、店名、Return Number、退款金額、剩下多少時間，請老闆找出那包貨檢查
   - BM：「Barang tu tengah dalam proses semakan ye bos 🙏 lepas siap semak, Shopee akan proses refund」
 - 不要點 Backlog 或訂單上的任何按鈕（Accept、Dispute 等），只能在聊天回覆
 
@@ -846,7 +846,7 @@
 - **嫌出貨慢，要取消訂單** → 不同意取消，請他收到時**拒收**；可以說明假期期間會比較慢，包裝的同事也有家人要陪。（內部：之後會把他列入黑名單，**這句不要對買家講**）
   - BM：「Maaf bos 🙏 order ni x boleh tarik balik ye. Musim cuti memang lambat sikit, team packing kami tengah kejar. Kalau bos memang tak nak, boleh reject parcel masa sampai ye」
 - **已安排運輸還想取消** → 已經包裝好，很難再去找包裹，不能取消
-- **取件失敗（Pickup attempt unsuccessful）** → **先看那張單現在的狀態**：已經是 **Shipped** → 告訴買家已經寄出了，不要再說 rider 會來取件；還沒寄 → 請買家放心，我們會再安排 rider，今天或明天來取件（老闆 12/30）
+- **取件失敗（Pickup attempt unsuccessful）** → **先看那張單現在的狀態**：已經是 **Shipped** → 告訴買家已經寄出了，不要再說 rider 會來取件；還沒寄 → 請買家放心，我們會再安排 rider，今天或明天來取件
   - BM：「Jangan risau bos 🙏 kami arrange rider semula, hari ni atau esok rider akan datang pickup ye」
   - EN：「Don't worry boss 🙏 we will arrange the rider again, today or tomorrow the rider will come to pick up ya」
 - **問「寄了沒」而且有好幾張單** → 在 Order 分頁往下捲，**每一張單的狀態都看過才回答**，說清楚哪一張寄了、哪一張還沒寄。不可以看到一張 Shipped 就說「Dah pos」
@@ -860,7 +860,7 @@
 - **投訴派送員態度** → 派送是 SPX 負責的，請他問 Shopee customer service
 - **要求通知派送員（例如改送樓層）** → 我們沒有派送員的聯絡方式，請他自己聯絡派送員
 - **問快遞每天幾點來收件**、**訂單被取消後 pickup 為什麼失敗** → 不確定，不要亂猜
-- **Instant Delivery 要改地址或取消**（老闆 12/30）→ 告訴他這個是 Instant Delivery，已經安排送貨員取貨了，我們改不到地址，也不能取消
+- **Instant Delivery 要改地址或取消**→ 告訴他這個是 Instant Delivery，已經安排送貨員取貨了，我們改不到地址，也不能取消
   - BM：「Maaf bos 🙏 ni order Instant Delivery, rider dah diarrange untuk ambil barang, jadi kami x boleh tukar alamat & x boleh tarik balik order ni ye」
   - EN：「Sorry boss 🙏 this is an Instant Delivery order, the rider is already arranged to pick up, so we can't change the address or withdraw the order ya」
   - 中：「不好意思哦老闆 🙏 這個是 Instant Delivery，已經安排送貨員取貨了，我們改不到地址，也不能取消哦」
@@ -872,7 +872,7 @@
 ## 4.9 先問清楚 / 只發 emoji / 不用回（老闆 2026-12 教的）
 
 **先問清楚再回：**
-- **看不懂買家在問什麼**（老闆 12/30：「問他什麼問題先」）→ 直接問他想問什麼、有什麼問題，不要只回「客服在忙」
+- **看不懂買家在問什麼**→ 直接問他想問什麼、有什麼問題，不要只回「客服在忙」
   - BM：「Maaf bos 🙏 boleh explain sikit lagi ye, bos nak tanya pasal apa?」
   - EN：「Sorry boss 🙏 can explain a bit more ya, what do you want to ask?」
 - 問退貨用哪間快遞寄（例如一定要用 J&T 嗎），但沒說貨有什麼問題 → 先問他貨有什麼問題
@@ -880,7 +880,7 @@
 - 收到貨後傳照片、很生氣但沒說問題 → 問他有什麼問題，請他說明並傳照片或影片
 - 只傳商品照片、只回 Okay → 問他有什麼問題嗎
 - 說少寄、一直問影片在哪 → 請他提供 unboxing video 和包裹照片
-- 說少收數量（例如買 3 瓶只收到 1 瓶），**已經傳了影片或照片** → 告訴他收到了、正在檢查，**不要自己答應怎麼處理**；老闆要自己看影片再決定（老闆 2026-12-30），做法見操作說明「WhatsApp 只用來問問題」
+- 說少收數量（例如買 3 瓶只收到 1 瓶），**已經傳了影片或照片** → 告訴他收到了、正在檢查，**不要自己答應怎麼處理**；老闆要自己看影片再決定，做法見操作說明「WhatsApp 只用來問問題」
   - 老闆答「都可以」→ 讓買家選**補寄**或**退款**。BM：「Maaf sangat bos 🙏 kami dah check. Bos nak kami pos lagi [2 botol] yang kurang tu, atau nak apply refund untuk [2 botol] tu kat Shopee?」
   - 買家選補寄 → 說我們會安排，**不要答應哪一天寄**，在 WhatsApp 問老闆什麼時候可以寄（寫買家、店名、訂單號、產品、數量）；選退款 → 請他在 Shopee 申請
 - ATF / 機油破了並傳了影片 → 請他提供**開箱**影片，照退貨流程處理
