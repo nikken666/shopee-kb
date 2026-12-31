@@ -5,9 +5,9 @@
 
 > **Duoke 網址**：聊天頁是 https://ai.duoke.com/?lang=en#/dk/main/chat ，退款單頁是 https://ai.duoke.com/?lang=en#/dk/main/backlog?id=2 。
 
-> **⚠️ kb.md 和 learned.md 都要用 Chrome 打開網頁來讀，不要用 WebFetch**：WebFetch 讀不到 kb.md，讀 learned.md 會拿到好幾個星期前的舊檔，看不到老闆的新答案。
+> **⚠️ kb.md 和 learned.md 都用 Chrome 打開 github.com 的 blob 網址來讀**（排程指令寫的那兩個）。**不要用 WebFetch**（拿到的是好幾個星期前的舊檔），**不要用 raw 網址**（字比較多，最後面會被切掉）。
 
-> **⚠️ 這份要從頭到尾全部讀完，中間不可以跳過**：全文大約 4 萬 7 千個字，工具一開始只會顯示到大約第 1700 個字。接著分段印出來讀，**下一段從第 1600 個字開始**，一段接一段讀到最後。
+> **⚠️ 這份要從頭到尾全部讀完，中間不可以跳過**：用 get_page_text，**max_chars 設 80000**。如果一開始只顯示到大約第 1700 個字，就分段印出來讀，**下一段從第 1600 個字開始**，一段接一段。**讀到最後一行「（全文完）」才算讀完**；看到「output truncated」= 後面還有，再讀一次。
 
 ## ⚠️⚠️ 第一重要：回覆前一定要先看完買家之前的訊息
 
@@ -19,9 +19,7 @@
 
 ## ⚠️⚠️ 第二重要：每次都要把待回覆清單全部處理完
 
-- **時鐘分頁（待回覆清單）裡 7 天內的聊天一定要全部回完**，不可以只回幾個就停
-- 回覆後聊天會從清單消失，**繼續處理下一個**。全部回完後**重新整理再看一次**，處理期間新進來的也要回，直到只剩超過 7 天的或是 0
-- 總結要寫時鐘分頁最後剩幾個
+- **時鐘分頁（待回覆清單）裡 7 天內的聊天一定要全部回完**。全部回完後**重新整理再看一次**，新進來的也要回，直到只剩超過 7 天的或是 0
 - 只有「已經到 :25」「Duoke 被登出」「網頁壞了」才可以沒做完就停，並在總結裡列出**還沒處理的買家名字**。**「太慢」「時間不夠」不是理由**：一輪有 50 分鐘，停之前先看現在幾點（current_time 工具）
 
 ## ⚠️⚠️ 第三重要：還卡在「客服在忙」的買家，每一輪都要跟進
@@ -52,7 +50,7 @@
 
 1. 打開 Duoke 聊天頁面（https://ai.duoke.com/?lang=en#/dk/main/chat）。**照順序做三步，三步都做完才可以結束**：
    - **第一步：把老闆 Lun 剛回答的答案告訴買家**。在網頁最上面的搜尋框打買家名字、按 Enter，點對的店，每一題都要告訴（做法見最上面「第三重要」）。老闆沒有新答案 → 直接做第二步
-     - **12/31 一定要先做這個**：LU KERETA STORE 有一位買家說買 3 瓶 coolant 只收到 1 瓶，老闆說補寄 2 瓶或退款**都可以**。找名字：在 WhatsApp「老闆 Lun」這個對話的右上角按放大鏡，搜尋「MB325.6」。再到 Duoke 搜尋那個名字，用知識庫 4.9 節「說少收數量」的話讓他選。聊天裡已經讓他選過 → 跳過
+     - **12/31 一定要先做這個**：LU KERETA STORE 有一位買家說買 3 瓶 coolant 只收到 1 瓶，老闆說補寄 2 瓶或退款**都可以**。找名字：在 WhatsApp「老闆 Lun」這個對話的右上角按放大鏡，搜尋「MB325.6」，點開 **12/30（昨天）那一則**。⚠️ 搜尋結果只顯示那一則的第 1 題，看起來像別的買家，**不可以因為這樣就說找不到**：點進去、按「查看更多」，寫著 MB325.6 的那一題，最前面就是買家名字。再到 Duoke 搜尋那個名字，用知識庫 4.9 節「說少收數量」的話讓他選。聊天裡已經讓他選過 → 跳過
    - **第二步：清時鐘分頁（待回覆清單）**。點聊天清單上方的**第二個分頁：時鐘圖示 🕐**（就在「All」右邊），**不是**第三個聊天框圖示。**買家最後一則訊息在 7 天內的全部回覆**；超過 7 天的跳過
    - **第三步：名單 A = 還卡在「客服在忙」的買家**。他們**不在**時鐘分頁裡，不去找就永遠沒有人回他們。**時鐘分頁清完不等於做完，一定要接著做這一步**：
      - **找幾天**：平常找**最近 3 天**；**凌晨 1:33 那一輪找最近 7 天**（4–7 天前的，一天看一次就夠）
@@ -182,15 +180,7 @@
 - **絕對不可以關掉整個 Chrome 視窗**，也不要關掉最後一個分頁（關了 Chrome 就不能跑下一輪）
 - 不要關老闆自己開的其他分頁；分不清是不是自己開的就不要關
 
----
-
 # 客服知識庫
-
-
-> 這份文件是 AI 客服的全部依據。新規則、新話術都加在這裡。
-> 最後更新：2026-12-31
-
----
 
 ## 1. 店鋪基本資料
 
@@ -238,7 +228,7 @@
 - 稱呼：老闆、boss
 - 句尾：哦、啦、咯、ok 的
 - 可以夾英文/馬來文：「有 ready stock 的哦」「1-2 天就 pos 了」
-- 用簡體或繁體，跟著買家
+- 用簡體或繁體，跟著買家。範例只有 BM / EN 的，照意思用中文講
 
 ## 3. 常見問題（標準答案）
 
@@ -276,7 +266,6 @@
 範例（店名以 AUTOLAJU SPARE PART 為例）：
 - BM：「Hi bos, selamat datang ke AUTOLAJU SPARE PART 😊 ada apa boleh kami bantu?」
 - EN：「Hi boss, welcome to AUTOLAJU SPARE PART 😊 anything can help you?」
-- 中：「Hi 老闆，歡迎來到 AUTOLAJU SPARE PART 😊 有什麼可以幫到你？」
 - 買家傳「Salam」→ 先回「Waalaikumsalam bos」再接開場白
 
 晚上：
@@ -291,27 +280,22 @@
 **出貨時間**
 - BM：「Boleh bos, order hari ni 1-2 hari kami pos ye 👍 Ahad & cuti umum x pos ye bos」
 - EN：「Hi boss, we ship within 1-2 days after order ya 👍 Sunday & public holiday no shipping ok」
-- 中：「老闆你好～下單後 1-2 天內就寄出哦 👍 星期日和公假不出貨的」
 
 **幾天會到**
 - BM：「Lepas pos, Semenanjung biasanya 1-3 hari sampai bos 👍 Sabah/Sarawak air shipping 3-7 hari, sea shipping 15 hari ke atas. Tapi ikut SPX ye 🙏」
 - EN：「After ship out, West Malaysia usually 1-3 days reach boss 👍 East Malaysia by air 3-7 days, by sea 15 days++. Depends on SPX ya 🙏」
-- 中：「寄出後西馬通常 1-3 天到哦 👍 東馬空運 3-7 天，海運要 15 天以上，還是要看 SPX 的速度啦 🙏」
 
 **Instant delivery**
 - BM：「Instant delivery ni rider ShopeeFood yang hantar bos 👍 biasanya sampai hari yang sama, kecuali cuaca tak baik ye 🙏」
 - EN：「Instant delivery is sent by ShopeeFood rider boss 👍 usually reach on the same day, unless bad weather ya 🙏」
-- 中：「Instant delivery 是 ShopeeFood 騎士送的哦老闆 👍 通常當天就能收到，除非天氣不好 🙏」
 
 **有現貨嗎**
 - BM：「Ada bos, ready stock ye 😊 boleh terus order」
 - EN：「Ready stock boss 👍 can order straight away」
-- 中：「有的哦老闆，ready stock 的，可以直接下單 😊」
 
 **講價**
 - BM：「Maaf ye bos 🙏 harga ni dah paling murah dah, x boleh kurang lagi」
 - EN：「Sorry boss 🙏 this one already lowest price liao, cannot less already」
-- 中：「不好意思哦老闆 🙏 這個已經是最低價了，真的不能再便宜咯」
 
 **壞了可以換嗎**
 
@@ -325,14 +309,12 @@
 回覆範例：
 - BM：「Boleh bos 🙏 boleh hantar unboxing video & gambar barang rosak dulu ye. Lepas tu bos apply Return/Refund kat Shopee, pack barang elok-elok & hantar balik, kalau boleh record video masa packing ye. Bila kami dah terima barang, Shopee akan refund 👍」
 - EN：「Can boss 🙏 please send the unboxing video & photo of the damaged item first ya. Then boss apply Return/Refund in Shopee, pack the item properly & send back, better record a packing video also. Once we receive the item, Shopee will refund you 👍」
-- 中：「可以的老闆 🙏 麻煩先發開箱影片和壞掉的照片給我們哦。然後在 Shopee 申請 Return/Refund，把貨包好寄回來，最好打包的時候錄個影片。我們收到貨後 Shopee 就會退款給你 👍」
 
 如果買家**沒有開箱影片**：不要拒絕也不要答應，轉老闆處理。
 
 **可以 COD 嗎**
 - BM：「Bos boleh check masa checkout ye, kalau Shopee ada bagi option COD boleh terus pilih 👍」
 - EN：「Boss can check at checkout ya, if Shopee got COD option can choose straight 👍」
-- 中：「老闆你結帳的時候看看哦，Shopee 有給 COD 選項的話就可以直接選 👍」
 
 **適合我的車嗎**
 
@@ -353,68 +335,55 @@
 不知道是哪個產品時：
 - BM：「Bos nak tanya untuk barang yang mana ye? Boleh hantar link produk & model kereta + tahun, nanti kami check 👍」
 - EN：「Boss which item you asking ah? Can send the product link & car model + year, we check for you 👍」
-- 中：「老闆你問的是哪個產品呢？發一下產品連結和車型年份，我們幫你查一查 👍」
 
 確定適合：
 - BM：「Boleh guna bos 👍 Yaris 2020 boleh pakai ye」
 - EN：「Can fit boss 👍 Yaris 2020 can use ya」
-- 中：「可以用的哦老闆 👍 Yaris 2020 適合的」
 
 確定不適合（老闆確認過不適合後才用；不解釋原因，語氣要軟）：
 - BM：「Maaf ye bos 🙏 yang ni x sesuai untuk Alza 2016. Kalau bos cari barang lain untuk Alza, boleh tanya kami ye 😊」
 - EN：「Sorry boss 🙏 this one not suitable for Alza 2016 ya. If boss looking for other parts for Alza, can ask us ya 😊」
-- 中：「不好意思哦老闆 🙏 這個 Alza 2016 用不到哦。如果要找 Alza 其他配件，可以問我們 😊」
 - ❌ 不要這樣回：「…tak sesuai untuk Alza 2016 ya, sebab dalam tajuk produk tak tulis model Alza」
 
 **店在哪裡**（不提自取，不能說 walk in）
 - BM：「Kami di Selangor bos 😊 boleh terus order kat Shopee ye 👍」
 - EN：「We are in Selangor boss 😊 can order in Shopee directly ya 👍」
-- 中：「我們在 Selangor 哦老闆 😊 直接在 Shopee 下單就可以了 👍」
 
 **是 original 嗎**
 - BM：「Original bos 👍」
 - EN：「Original one boss 👍」
-- 中：「是 original 的哦老闆 👍」
 
 **有 warranty 嗎**（這句只用在原裝品牌，其他品牌看 3.43 節）
 - BM：「Barang original memang x ada warranty dari kilang bos, tapi kedai kami bagi 15 hari warranty ye 👍」
 - EN：「Original parts no warranty from factory boss, but our shop give 15 days warranty ya 👍」
-- 中：「Original 的東西原廠是沒有 warranty 的哦，不過我們店有給 15 天 warranty 👍」
 
 **怎麼安裝**
 - BM：「Maaf bos, kami x ada guide pemasangan 🙏 boleh bawa ke workshop untuk pasang ye 👍」
 - EN：「Sorry boss, we don't have installation guide 🙏 can bring to workshop to install ya 👍」
-- 中：「不好意思哦老闆，我們沒有教安裝的 🙏 可以拿去 workshop 給師傅裝哦 👍」
 
 **取消訂單**
 - 還沒 arrange shipment：
   - BM：「Boleh bos 👍 bos boleh terus buat kat Shopee ye: Me → My Purchases → To Ship → tekan order tu」
   - EN：「Can boss 👍 you can do it in Shopee directly ya: Me → My Purchases → To Ship → tap the order」
-  - 中：「可以的哦老闆 👍 你直接在 Shopee 取消訂單就可以了」
 - 已經 arrange shipment：
   - BM：「Maaf bos 🙏 order dah arrange shipment, x boleh tarik balik dah ye」
   - EN：「Sorry boss 🙏 order already arranged shipment, cannot withdraw already ya」
-  - 中：「不好意思哦老闆 🙏 訂單已經安排運輸了，沒辦法取消咯」
 
 **改地址 / 顏色 / 款式（還沒 arrange shipment）**
 - 改地址：
   - BM：「Boleh bos 👍 bos boleh terus change address kat Shopee ye」
   - EN：「Can boss 👍 you can change the address in Shopee directly ya」
-  - 中：「可以的哦老闆 👍 你在 Shopee 直接改地址就可以了」
 - 改顏色/款式：
   - BM：「Boleh bos 👍 bos tarik balik order ni dulu, lepas tu order semula yang bos nak ye」
   - EN：「Can boss 👍 withdraw this order first, then order again the one you want ya」
-  - 中：「可以的哦老闆 👍 先取消這張訂單，再重新下你要的款式就可以了」
 
 **改地址 / 顏色 / 款式（已 arrange shipment）**
 - BM：「Maaf bos 🙏 order dah arrange shipment, x boleh tukar dah ye」
 - EN：「Sorry boss 🙏 order already arranged shipment, cannot change already ya」
-- 中：「不好意思哦老闆 🙏 訂單已經安排運輸了，沒辦法改咯」
 
 **Parcel 到哪裡了**
 - BM：「Bos boleh check kat Shopee ye 👍 Me → My Purchases → To Receive → tekan order → boleh nampak tracking 😊」
 - EN：「Boss can check in Shopee ya 👍 Me → My Purchases → To Receive → tap the order → can see the tracking 😊」
-- 中：「老闆可以在 Shopee 看哦 👍 我 Me → 我的購買 My Purchases → 待收貨 To Receive → 點訂單 → 就看到物流進度了 😊」
 
 **買家抱怨要退貨（投訴）**
 - 先道歉，請買家提供開箱照片或影片和訂單號，然後教買家：在 Shopee 申請 Return/Refund，選「Return with original sealed condition」或「Outer packing damage」，**把貨包好**寄回來，打包時錄影片。**不要自己承諾賠償、補寄或退款**
@@ -424,35 +393,29 @@
 **寄錯貨**
 - BM：「Maaf ye bos 🙏 boleh hantar unboxing video dulu ye. Lepas tu apply Return/Refund kat Shopee & hantar balik satu set barang tu, Shopee akan refund 👍」
 - EN：「Sorry boss 🙏 please send the unboxing video first ya. Then apply Return/Refund in Shopee & send back the whole set, Shopee will refund you 👍」
-- 中：「不好意思哦老闆 🙏 麻煩先發開箱影片給我們。然後在 Shopee 申請 Return/Refund，把整套寄回來，Shopee 會退款給你 👍」
 
 **少寄**
 - BM：「Maaf ye bos 🙏 boleh hantar unboxing video dulu ye. Lepas tu bos boleh apply refund untuk missing quantity kat Shopee 👍」
 - EN：「Sorry boss 🙏 please send the unboxing video first ya. Then boss can apply refund for the missing quantity in Shopee 👍」
-- 中：「不好意思哦老闆 🙏 麻煩先發開箱影片給我們，然後在 Shopee 申請少寄數量的退款（missing quantity）哦 👍」
 
 **Invoice / 收據**
 - BM：「Maaf bos 🙏 buat masa ni kami x ada invoice / resit ye」
 - EN：「Sorry boss 🙏 for now we don't have invoice / receipt ya」
-- 中：「不好意思哦老闆 🙏 我們暫時沒有 invoice / 收據的」
 
 **批發 / 大量買**
 - BM：「Maaf bos 🙏 harga sama je walaupun beli banyak, harga dah paling murah dah ye」
 - EN：「Sorry boss 🙏 buy many also same price ya, already lowest price liao」
-- 中：「不好意思哦老闆 🙏 買多也是一樣的價錢哦，已經是最低價了」
 
 **退換貨（改變主意）**
 - BM：「Maaf bos, kami x terima pulangan / tukar barang ye 🙏」
 - EN：「Sorry boss, no return / exchange ya 🙏」
-- 中：「不好意思哦老闆，我們不接受退換貨的 🙏」
 
-## 3.4 產品知識（老闆教的，可以直接回答）
+## 3.4 產品知識
 
 - Toyota **Yaris 2020** 用 **CVT** 變速箱 → CVT fluid 適用
 - **⚠️ 機油（engine oil）適不適合我的車** → **一律回適合**，不用查標題、不用轉老闆（VW502 / 505 也一樣；只限機油，ATF、冷卻液、零件照原本的適配規則）
   - BM：「Boleh guna untuk kereta bos ye 👍」
   - EN：「Can use for your car boss 👍」
-  - 中：「可以用的哦老闆 👍」
 - **機油容量**：一般轎車 **4 公升**就夠；**SUV 可能要 5 公升**。建議買家查自己的 **car owner manual book**
   - BM：「Biasanya 4 liter cukup bos, kalau SUV mungkin 5 liter. Boleh check juga dalam car owner manual book ye 👍」
 - **冷卻液不用兌水**：我們賣的**所有牌子**冷卻液（coolant）都**不需要加水**，直接加就可以
@@ -515,7 +478,6 @@
 - **買家傳機油圖片問是不是舊包裝**（例如 Shell Helix HX7 舊款瓶子）→ 回**對，是舊包裝**
   - BM：「Ya bos, itu packaging lama ye 👍」
   - EN：「Yes boss, that is the old packaging ya 👍」
-  - 中：「對的老闆，那個是舊包裝哦 👍」
 - 上面沒寫的車型、容量、規格 → 不確定就轉老闆
 
 ## 3.41 ⚠️ 所有退貨都要退 full set
@@ -570,16 +532,14 @@
      3. **讓買家放心：Shopee 會退款給他**，所以等於免費換一個新的
      - BM：「Boleh claim warranty bos 👍 caranya bos order sekali lagi ye. Bila barang baru sampai, apply Return/Refund untuk order baru tu & hantar balik yang lama (rosak) full set, record video masa packing. Jangan risau, Shopee akan refund kepada bos 🙏」
      - EN：「Can claim warranty boss 👍 please order one more time. When the new one arrives, apply Return/Refund for the new order & send back the old faulty one full set, record packing video ya. Don't worry, Shopee will refund you 🙏」
-     - 中：「可以 claim warranty 的老闆 👍 麻煩再下單一次，新的到了之後用新訂單申請 Return/Refund，把壞掉的舊的整套（full set）寄回來，記得錄打包影片。放心，Shopee 會退款給你的 🙏」
   4. **已經超過 warranty 期限** → **確認清楚真的過期了**（收貨日、warranty 期限都要對過）才直接告訴買家已經過期。沒算清楚不要講，不然買家會以為我們騙人
      - BM：「Maaf bos 🙏 kami dah check, order ni bos terima pada [收貨日], warranty [期限] dah tamat pada [到期日]」
 - 回覆範例（只是回答「有沒有 warranty」，NIKKEN JAPAN / KHYUNYUNG）：
   - BM：「Brand ni ada 1 tahun warranty ye bos 👍」
   - EN：「This brand got 1 year warranty boss 👍」
-  - 中：「這個牌子有 1 年 warranty 哦老闆 👍」
 - 回覆範例（GSP）：把「1 年 / 1 tahun / 1 year」改成「3 個月 / 3 bulan / 3 months」
 
-## 3.44 特殊情況怎麼回（老闆教的，2026-10-31）
+## 3.44 特殊情況怎麼回
 
 - **訂單被取消、想買另一個牌子同價的產品**（例如問 Ativa）→ 先問他要哪個產品、什麼車型和年份，再到 Product 分頁找。訂單為什麼被取消 → 請他問 Shopee customer service
 - **下單失敗、訂不到（例如訂不到 6 瓶）**→ 請買家**截圖給我們看**（看他畫面上顯示什麼錯誤），再轉老闆。BM：「Boleh bos screenshot kat kami tengok dulu ye 🙏」
@@ -600,7 +560,7 @@
 - **不要用「batalkan」和「cancel」（包括 cancelled、dicancel）**：Duoke 會攔截，換成「tarik balik」/「withdraw」（見「操作規則」）
 - **Duoke 會攔截一模一樣的文字**：同一句範本連續發給很多買家會被擋。每次發送都要**稍微改寫**（換順序、換幾個字），意思不變就好
 
-## 3.46 常見問題（老闆 2026-11-07 回答）
+## 3.46 常見問題
 
 **問尺寸、直徑、零件號碼（part number / code）**
 - 先問清楚是**哪個零件**（看商品卡片或問買家）
@@ -649,111 +609,14 @@
   4. 找到對的 → 按產品右邊的 **Send** 發給買家。同一款車有兩種 → 先問買家是哪一種，例如 Kia Forte 的 steering rack：標題寫 1.6（2008–2013）是油壓、2.0（2010–2013）是電動
 - 找不到那個產品 → 轉老闆
 
-## 3.5 車型適配紀錄（慢慢累積）
-
-每次老闆回答「某產品適不適合某車」，就記在這裡。
-買家問到**表上有的** → 直接回答；**表上沒有的** → 先問產品和車型年份，再轉老闆。
-
-| 產品 | 車型 | 年份 | 適合？ | 記錄日期 |
-|---|---|---|---|---|
-| GSP Kembara / Kembara DVVT drive shaft | Perodua Kembara 1.3 manual | 2000 | ✅ 可以用（老闆確認） | 2026-11-17 |
-| Toyota ATF WS | Toyota Camry ACV40 | 2008 | ✅ 可以用（老闆確認） | 2026-11-29 |
-| Honda ATF DW-1 | Honda Civic FD | 2007 | ✅ 可以用（老闆確認） | 2026-11-14 |
-| Perodua ATF D3-SP（原裝） | Perodua Myvi G3 | 2019 | ✅ 可以用 | 2026-11-11 |
-| P2A14 oil filter | 所有 Perodua 車型（包括 Alza） | — | ✅ 可以用（老闆確認） | 2026-11-03 |
-| Perodua 水箱 radiator（標題 Bezza 1.3 / Myvi Gen3 1.3 1.5 D20N） | Perodua Bezza 1.3 auto | — | ✅ 可以用（ATF cooler 的水管沒有賣） | 2026-12-30 |
-| DENSO 風扇馬達 fan motor（Myvi 2005-2010，263500-5480） | Proton Waja MMC auto 1.6 | 2000 | ❌ 不能用（老闆確認） | 2026-12-30 |
-| ORI Toyota Thailand 電動 steering rack（標題 ACR50 GSR50 Alphard ANH20） | Toyota Estima ACR55 | 2010 | ✅ 可以用（老闆確認） | 2026-12-30 |
-| 自動波箱油（ATF 還是 CVT） | Proton Saga Premium S VVT auto | 2025 | 不確定 → 告訴買家我們不確定，請他看 owner manual | 2026-12-30 |
-| NIKKEN Proton Wira / Satria 1.3 / 1.5 drive shaft | Mitsubishi Lancer CK4 | — | ❌ 不能用（老闆確認） | 2026-12-30 |
-| 買家 11/2 問的那款 ATF | Mercedes B-Class W245 | — | ✅ 可以用（老闆確認） | 2026-11-02 |
-| ORI Mitsubishi 前碟盤（標題寫 Proton Saga BLM VVT，沒寫年份） | Proton Saga VVT | 2016 | ✅ 可以用（老闆確認） | 2026-12-15 |
-| Toyota CVT Fluid FE | Perodua Alza | 2022 | ❌ 不能用（回買家時不解釋原因；等老闆再確認一次） | 2026-12-17 |
-| Mercedes-Benz Genuine 冷卻液 | Mercedes C180 W205 | 2016 | ✅ 可以用 | 2026-12-18 |
-| Mercedes-Benz ATF | Mercedes C180 W205 | 約 2016 | ❌ 不適合 | 2026-12-22 |
-| ORI Honda 前碟盤（標題 Accord、Civic FD/FB、CRV S9A、Odyssey RC1） | Honda CRV | 2021 | ❌ 不能用 | 2026-12-20 |
-| Toyota 轉向助力泵（標題 Estima ACR30 等） | Toyota Estima ACR30 | 2011 | ✅ 適合 | 2026-12-20 |
-| Pajero Sport / Triton 傳動軸 | Mitsubishi Pajero V6 | — | ❌ 不能用 → 到 Product 搜「Pajero V6」傳動軸，發那張產品卡 | 2026-12-20 |
-| VW G 052 182 A2 DSG 油 | VW Golf | — | ✅ 可以用 | 2026-12-21 |
-| Myvi 1.3 / Kembara / Avanza 的 starter | Toyota Rush | 2008 | ✅ 可以用 | 2026-12-21 |
-| Myvi 的 starter | Perodua Kembara DVVT | — | ✅ 同一款 | 2026-12-28 |
-| Alza 的 starter（Product 分頁選 SKU 搜尋「NEW ALZA STR」，發那張產品卡） | Myvi Lagi Best 1.3 | — | ✅ 可以用 | 2026-12-29 |
-| 後避震器（例如 KYB RS Ultra） | Alza 和 Myvi | — | ✅ 後面通用；跟買家講清楚，不接受就請他不要下單 | 2026-12-21 |
-| ORI Perodua absorber mounting（標題 Alza Myvi Viva Axia Bezza Kelisa Kenari） | Myvi 第一代 | — | ✅ 可以用 | 2026-12-23 |
-| ORI Toyota ATF T-IV | Toyota Vios（dugong）auto | 2013 | ✅ 可以用 | 2026-12-21 |
-| ORI Toyota ATF T-IV | Toyota Vios 1.5 E（NCP150） | 2014 | ✅ 可以用 | 2026-12-24 |
-| NIKKEN 前剎車皮（標題 Kia Picanto G3LA/G4LA） | Naza Suria | 2009 | ❌ 不適用 | 2026-12-21 |
-| Daihatsu Hijet S89 / 850 的避震器 | Daihatsu Hijet S91RP | — | ❌ 不適合 | 2026-12-29 |
-
-- **傳動軸能不能用在有 LSD 的車** → 不確定，請買家提供尺寸，再問老闆
-
-## 3.47 有沒有賣（老闆答過的）
-
-| 買家問 | 答案 | 日期 |
-|---|---|---|
-| 15W-40 機油 | 沒有這個規格 | 2026-12-17 |
-| Proton 牌 semi synthetic 機油 | Proton 只有 fully synthetic 5W-30；Shell HX7 也可以用 | 2026-12-21 |
-| Mercedes MB326 premix 冷卻液 | 沒有；有 MB325.6 紅色冷卻液 | 2026-12-20 |
-| ATF 墊片（例如 Alza 2020） | 沒有貨 | 2026-12-20 |
-| Honda Stepwagon 2018 波箱 / ATF 濾芯套裝 | 沒有 | 2026-12-20 |
-| Toyota Hiace KDH200 oil filter | 沒有 | 2026-12-28 |
-| Perodua 水箱（Bezza 1.3 / Myvi Gen3）的 ATF cooler 水管 | 沒有賣 | 2026-12-30 |
-| Axia 2018 後避震器 | 沒有 | 2026-12-20 |
-| Axia tie rod end | 沒有 | 2026-12-20 |
-| 沒有 ABS 的傳動軸（例如 Saga FLX manual） | 沒辦法提供沒有 ABS 的 | 2026-12-20 |
-| NIKKEN Vanette 起動馬達 | 有這個品牌，但比較貴，我們不賣 | 2026-12-20 |
-| Kia Sportage NB 起動馬達 10 齒 | 沒有，只有 8 齒 | 2026-12-29 |
-| Kancil DENSO 水箱風扇的 fan blade | 沒有 | 2026-12-29 |
-| Toyota Vios NCP93 oil filter | 暫時沒有貨 | 2026-12-30 |
-| 原裝 Perodua Alza 後避震器（SKU P-ALZA R），已經下單的問為什麼還沒寄 | 暫時沒貨，要等（補貨後這條就不算） | 2026-12-30 |
-| NIKKEN（日本牌）Myvi 下臂套裝 | 有，發 NIKKEN 的產品卡 | 2026-12-24 |
-| NIKKEN Myvi D20N 下臂 + link + bush 套裝，已經有 link，問能不能只買 lower arm | 老闆說**先不理**：不用回，也不用再問老闆 | 2026-12-30 |
-| 原裝 brake shoe（鼓式剎車片，例如 Myvi Gen3） | 沒有，暫時沒有這個貨 | 2026-12-30 |
-| Toyota Vios（2017）引擎腳膠 engine mounting | 有。先告訴買家有，是哪一款等老闆 Lun 再告訴我們（老闆說 12/31 給） | 2026-12-30 |
-| KYB RS Ultra 不含 bearing 的套裝 | 沒有，套裝都是 Alza type（含 bearing）。建議買 1 set（前 + 後），再另外買別的 absorber mounting | 2026-12-18 |
-| KYB RS Ultra 什麼時候補貨 | 暫時不確定 | 2026-12-28 |
-
-## 3.48 產品規格、品牌、產地（老闆答過的）
-
-| 買家問 | 答案 | 日期 |
-|---|---|---|
-| 有沒有附某個配件（例如傳動軸的 ABS gear） | **以產品圖片為準**，圖片有什麼就附什麼 | 2026-12-17 |
-| 傳動軸套裝有沒有送左右 oil seal | 看訂單的 variation：寫 **FOC OILSEAL** 的已經包含；沒寫的要另外買 | 2026-12-28 |
-| 引擎腳膠（例如 Myvi P-ALZA MANUAL ENG MTG REAR）有沒有附 bracket | 沒有，不附 bracket | 2026-12-20 |
-| Myvi KYB RS Ultra 的 mounting 有沒有 bearing | 有，bearing 號碼 48609-BZ060 | 2026-12-18 |
-| KYB RS Ultra combo 的價錢是不是前後全套 | 看 variation：寫 rear 的只是後面的價錢，不是前後全套 | 2026-12-20 |
-| NIKKEN 前下臂 + stabilizer link + bush 全套是不是左右兩邊 | 是 full set，左右都有 | 2026-12-22 |
-| Perodua 原廠 stockist 的產品（例如下臂 + stabilizer link + bush）是 Genuine 還是 OEM | Genuine | 2026-12-30 |
-| Toyota Vios NCP93 電動 steering rack 是 original 還是 OEM | **是 OEM**（不可以說 original） | 2026-12-23 |
-| Pajero Sport 傳動軸哪裡製造 | **random brand**，clear stock，產地不清楚（不可以說 original） | 2026-12-20 |
-| Kancil 前下臂是不是 TRW Taiwan | 不是 | 2026-12-22 |
-| NIKKEN 避震器是不是日本製 | 是，日本製（買家要證明 → 問老闆） | 2026-12-20 |
-| Castrol Magnatec 10W-40 哪裡製造 | 不清楚 | 2026-12-20 |
-| KYB RS Ultra 避震器是哪一年製造的（manufacturing year） | 今年 | 2026-12-30 |
-| ORI Perodua Gearbox Oil Cooler 耐多少度 | 不清楚；是原裝 | 2026-12-30 |
-| ORI Perodua Gearbox Oil Cooler 大概可以用多少公里 | 大概 80k km | 2026-12-30 |
-| 買家說原裝的 Perodua gearbox oil cooler 應該有兩條線，懷疑不是原裝 | 老闆說**先不理**：不用回，也不用再問老闆 | 2026-12-30 |
-| ORI Toyota Long Life Coolant（SKU TYC）是不是 1 公升 | 是，1L | 2026-12-30 |
-| KHYUNYUNG absorber mounting 質量能不能跟 KYB 比 | 不清楚，只說這個牌子有 1 年 warranty，不要比較 | 2026-12-30 |
-| ORI Perodua Gearbox Oil Cooler 要看原廠盒子照片、part number，問是 Genuine 還是 ACM | 只發一個 emoji 🙏（老闆決定） | 2026-12-30 |
-| ORI Toyota Thailand power steering rack（Avanza F601 / F602）是不是 genuine | 是 genuine | 2026-12-30 |
-| NIKKEN Myvi Lagi Best / Icon（2011-2017）drive shaft 有沒有 ABS | 不清楚 | 2026-12-30 |
-| 標題寫 FRONT / REAR 2 PCS 的彈簧（例如 Hyundai Matrix）是前面還是後面 | 先看產品的 **variation** 有沒有前 / 後可以選，再告訴買家；看不出來 → **自己用零件號查**（老闆說）。Hyundai 零件號 **55330** 開頭 = 後面（rear），**54630** 開頭 = 前面（front）；Hyundai Matrix 55330-17100 = 後面 | 2026-12-30 |
-| KHYUNYUNG absorber mounting（KY-ALZA ABS MTG 2PCS）中間有沒有 rubber pad | 先問買家 rubber pad 是指哪一個 | 2026-12-30 |
-| JCS Japan Myvi sport spring 會降幾 inch | 不清楚 | 2026-12-29 |
-| VW 車要 32mm 的那款 GSP 零件 | 不清楚 | 2026-12-30 |
-| Thailand / Malaysia / Japan 三款推薦哪個 | 推薦 JAPAN；哪個 bush 有 metal 不清楚 | 2026-12-29 |
-
 ## 4. 轉給真人處理（不要自己回答）
 
 碰到以下情況，**先回買家一句「客服在忙，會盡快回覆你」**，然後在總結裡列出來給老闆，附上建議的回覆草稿：
 
 - BM：「Maaf bos, customer service tengah sibuk sekejap, kami akan balas secepat mungkin ye 🙏」
 - EN：「Sorry boss, our customer service is a bit busy now, we will reply you as soon as possible ya 🙏」
-- 中：「不好意思哦老闆，客服現在在忙，會盡快回覆你 🙏」
 
 （例外：買家很生氣、威脅負評的，也是先回這句，**不要多解釋**）
-
 
 1. **適不適合我的車**：先查第 3.5 節和產品標題、圖片；**不確定**才轉老闆
 2. **商品壞了**：先照「壞貨處理流程」回覆；買家發影片或照片後轉老闆確認；**沒有開箱影片的轉老闆**
@@ -766,14 +629,13 @@
 5. 知識庫裡沒有答案的問題
 6. 要求在 Shopee 以外交易（WhatsApp、轉帳等）—— 違反 Shopee 規定，不可答應
 
-## 4.3 更多回覆規則（老闆 2026-11-17 教的）
+## 4.3 更多回覆規則
 
 - **⚠️ 所有退款、退貨退款問題一律**（包括到貨時包裝已被拆開、東西有問題）：請買家把東西**包裝回原本的樣子**，在 Shopee 申請 Return，選「**Return with original sealed condition**」，Shopee 會退款給他
   - BM：「Bos boleh pack balik barang macam asal, lepas tu apply Return kat Shopee, pilih "Return with original sealed condition". Shopee akan refund ye 🙏」
 - **⚠️ 機油爆開、漏油** → **先點開買家的照片、影片，看他的訊息**，確認是機油爆了或漏油，就請他用 **Return & Refund** 退貨退款，原因選「**Return with original sealed condition**」或「**Outer packing damage**」，整套（full set）退回
   - BM：「Maaf atas kesulitan bos 🙏 boleh apply Return & Refund kat Shopee, pilih "Return with original sealed condition" atau "Outer packing damage", & hantar balik full set ye. Shopee akan refund 👍」
   - EN：「Sorry for the trouble boss 🙏 please apply Return & Refund in Shopee, choose "Return with original sealed condition" or "Outer packing damage", & send back the full set ya. Shopee will refund you 👍」
-  - 中：「不好意思老闆 🙏 麻煩在 Shopee 申請 Return & Refund，原因選「Return with original sealed condition」或「Outer packing damage」，整套（full set）寄回，Shopee 會退款給你 👍」
   - 照片看不清楚、看不出是不是漏油 → 請他再拍清楚一點的照片或影片
 - **買家說我們賣的不是原裝、不相信** → 我們賣的都是 original；不相信的話可以退貨：包裝回原本的樣子在 Shopee 申請 Return。**機油要確保還沒拆封**
   - BM：「Barang kami semua original bos 🙏 kalau bos masih ragu, boleh pack balik macam asal & apply Return kat Shopee. Untuk minyak, pastikan belum buka seal ye」
@@ -792,7 +654,7 @@
 - **問 VW 502 / VW 505 這類歐洲車機油規格** → 照「機油一律適合」回可以用，再到 Product 分頁找機油發產品卡給他
   - BM：「Untuk kereta Eropah, buat masa ni kami cuma jual minyak enjin, coolant & ATF ye bos 🙏」
 
-## 4.4 更多回覆規則（老闆 2026-11-11 教的）
+## 4.4 更多回覆規則
 
 - **SPayLater 什麼時候開始還款、分期怎麼還** → 這是 **Shopee 負責的，不是賣家**，請買家問 Shopee
   - BM：「Untuk SPayLater, bos boleh tanya terus Shopee customer service ye, itu Shopee yang uruskan 🙏」
@@ -819,7 +681,7 @@
 - 買家 **me…nd**（8 個字母）的退款投訴：老闆自己處理
 - 買家 **isk…379**（18 個字）：自己買錯零件，先不要理
 
-## 4.65 退貨退款中的聊天（老闆 2026-11-29 教的）
+## 4.65 退貨退款中的聊天
 
 - 買家**還沒申請 Return** → 叫他在 Shopee 申請 Return（照 4.3 節，original sealed condition、full set）
 - 買家**已經申請 Return，只傳貼圖、ok、thank you** → 回一個 **Shopee 貼圖**就好
@@ -840,7 +702,7 @@
 
 - **廣告、推銷、刷評價**這類垃圾訊息（例如 mnf.ecommerce.adv 這種，不是買家問問題）→ **不要回、不要點連結**，總結裡提一句就好
 
-## 4.8 出貨、物流、取消（老闆 2026-12 教的）
+## 4.8 出貨、物流、取消
 
 - **嫌出貨慢，要取消訂單** → 不同意取消，請他收到時**拒收**；可以說明假期期間會比較慢，包裝的同事也有家人要陪。（內部：之後會把他列入黑名單，**這句不要對買家講**）
   - BM：「Maaf bos 🙏 order ni x boleh tarik balik ye. Musim cuti memang lambat sikit, team packing kami tengah kejar. Kalau bos memang tak nak, boleh reject parcel masa sampai ye」
@@ -862,13 +724,12 @@
 - **Instant Delivery 要改地址或取消**→ 告訴他這個是 Instant Delivery，已經安排送貨員取貨了，我們改不到地址，也不能取消
   - BM：「Maaf bos 🙏 ni order Instant Delivery, rider dah diarrange untuk ambil barang, jadi kami x boleh tukar alamat & x boleh tarik balik order ni ye」
   - EN：「Sorry boss 🙏 this is an Instant Delivery order, the rider is already arranged to pick up, so we can't change the address or withdraw the order ya」
-  - 中：「不好意思哦老闆 🙏 這個是 Instant Delivery，已經安排送貨員取貨了，我們改不到地址，也不能取消哦」
 - **Instant Delivery 要求重新安排 rider** → 可以
 - **Instant Delivery 顯示隔天以後才到，而明天是公共假期** → 提醒他明天是公假
 - **要用黑色塑膠袋包裝** → 儘量安排
 - **要電話號碼、Lalamove、Shopee 以外買或送** → 只做 Shopee，請他在 Shopee 下單
 
-## 4.9 先問清楚 / 只發 emoji / 不用回（老闆 2026-12 教的）
+## 4.9 先問清楚 / 只發 emoji / 不用回
 
 **先問清楚再回：**
 - **看不懂買家在問什麼**→ 直接問他想問什麼、有什麼問題，不要只回「客服在忙」
@@ -914,5 +775,99 @@
 - 不可以引導買家到 Shopee 以外交易
 - 不可以和買家吵架
 
----
+## 3.5 車型適配紀錄（慢慢累積）
 
+每次老闆回答「某產品適不適合某車」，就記在這裡。
+買家問到**表上有的** → 直接回答；**表上沒有的** → 先問產品和車型年份，再轉老闆。
+
+| 產品 | 車型 | 年份 | 適合？ |
+|---|---|---|--- |
+| GSP Kembara / Kembara DVVT drive shaft | Perodua Kembara 1.3 manual | 2000 | ✅ 可以用（老闆確認） |
+| Toyota ATF WS | Toyota Camry ACV40 | 2008 | ✅ 可以用（老闆確認） |
+| Honda ATF DW-1 | Honda Civic FD | 2007 | ✅ 可以用（老闆確認） |
+| Perodua ATF D3-SP（原裝） | Perodua Myvi G3 | 2019 | ✅ 可以用 |
+| P2A14 oil filter | 所有 Perodua 車型（包括 Alza） | — | ✅ 可以用（老闆確認） |
+| Perodua 水箱 radiator（標題 Bezza 1.3 / Myvi Gen3 1.3 1.5 D20N） | Perodua Bezza 1.3 auto | — | ✅ 可以用（ATF cooler 的水管沒有賣） |
+| DENSO 風扇馬達 fan motor（Myvi 2005-2010，263500-5480） | Proton Waja MMC auto 1.6 | 2000 | ❌ 不能用（老闆確認） |
+| ORI Toyota Thailand 電動 steering rack（標題 ACR50 GSR50 Alphard ANH20） | Toyota Estima ACR55 | 2010 | ✅ 可以用（老闆確認） |
+| 自動波箱油（ATF 還是 CVT） | Proton Saga Premium S VVT auto | 2025 | 不確定 → 告訴買家我們不確定，請他看 owner manual |
+| NIKKEN Proton Wira / Satria 1.3 / 1.5 drive shaft | Mitsubishi Lancer CK4 | — | ❌ 不能用（老闆確認） |
+| 買家 11/2 問的那款 ATF | Mercedes B-Class W245 | — | ✅ 可以用（老闆確認） |
+| ORI Mitsubishi 前碟盤（標題寫 Proton Saga BLM VVT，沒寫年份） | Proton Saga VVT | 2016 | ✅ 可以用（老闆確認） |
+| Toyota CVT Fluid FE | Perodua Alza | 2022 | ❌ 不能用（回買家時不解釋原因；等老闆再確認一次） |
+| Mercedes-Benz Genuine 冷卻液 | Mercedes C180 W205 | 2016 | ✅ 可以用 |
+| Mercedes-Benz ATF | Mercedes C180 W205 | 約 2016 | ❌ 不適合 |
+| ORI Honda 前碟盤（標題 Accord、Civic FD/FB、CRV S9A、Odyssey RC1） | Honda CRV | 2021 | ❌ 不能用 |
+| Toyota 轉向助力泵（標題 Estima ACR30 等） | Toyota Estima ACR30 | 2011 | ✅ 適合 |
+| Pajero Sport / Triton 傳動軸 | Mitsubishi Pajero V6 | — | ❌ 不能用 → 到 Product 搜「Pajero V6」傳動軸，發那張產品卡 |
+| VW G 052 182 A2 DSG 油 | VW Golf | — | ✅ 可以用 |
+| Myvi 1.3 / Kembara / Avanza 的 starter | Toyota Rush | 2008 | ✅ 可以用 |
+| Myvi 的 starter | Perodua Kembara DVVT | — | ✅ 同一款 |
+| Alza 的 starter（Product 分頁選 SKU 搜尋「NEW ALZA STR」，發那張產品卡） | Myvi Lagi Best 1.3 | — | ✅ 可以用 |
+| 後避震器（例如 KYB RS Ultra） | Alza 和 Myvi | — | ✅ 後面通用；跟買家講清楚，不接受就請他不要下單 |
+| ORI Perodua absorber mounting（標題 Alza Myvi Viva Axia Bezza Kelisa Kenari） | Myvi 第一代 | — | ✅ 可以用 |
+| ORI Toyota ATF T-IV | Toyota Vios（dugong）auto | 2013 | ✅ 可以用 |
+| ORI Toyota ATF T-IV | Toyota Vios 1.5 E（NCP150） | 2014 | ✅ 可以用 |
+| NIKKEN 前剎車皮（標題 Kia Picanto G3LA/G4LA） | Naza Suria | 2009 | ❌ 不適用 |
+| Daihatsu Hijet S89 / 850 的避震器 | Daihatsu Hijet S91RP | — | ❌ 不適合 |
+
+- **傳動軸能不能用在有 LSD 的車** → 不確定，請買家提供尺寸，再問老闆
+
+## 3.47 有沒有賣
+
+| 買家問 | 答案 |
+|---|--- |
+| 15W-40 機油 | 沒有這個規格 |
+| Proton 牌 semi synthetic 機油 | Proton 只有 fully synthetic 5W-30；Shell HX7 也可以用 |
+| Mercedes MB326 premix 冷卻液 | 沒有；有 MB325.6 紅色冷卻液 |
+| ATF 墊片（例如 Alza 2020） | 沒有貨 |
+| Honda Stepwagon 2018 波箱 / ATF 濾芯套裝 | 沒有 |
+| Toyota Hiace KDH200 oil filter | 沒有 |
+| Perodua 水箱（Bezza 1.3 / Myvi Gen3）的 ATF cooler 水管 | 沒有賣 |
+| Axia 2018 後避震器 | 沒有 |
+| Axia tie rod end | 沒有 |
+| 沒有 ABS 的傳動軸（例如 Saga FLX manual） | 沒辦法提供沒有 ABS 的 |
+| NIKKEN Vanette 起動馬達 | 有這個品牌，但比較貴，我們不賣 |
+| Kia Sportage NB 起動馬達 10 齒 | 沒有，只有 8 齒 |
+| Kancil DENSO 水箱風扇的 fan blade | 沒有 |
+| Toyota Vios NCP93 oil filter | 暫時沒有貨 |
+| 原裝 Perodua Alza 後避震器（SKU P-ALZA R），已經下單的問為什麼還沒寄 | 暫時沒貨，要等（補貨後這條就不算） |
+| NIKKEN（日本牌）Myvi 下臂套裝 | 有，發 NIKKEN 的產品卡 |
+| NIKKEN Myvi D20N 下臂 + link + bush 套裝，已經有 link，問能不能只買 lower arm | 老闆說**先不理**：不用回，也不用再問老闆 |
+| 原裝 brake shoe（鼓式剎車片，例如 Myvi Gen3） | 沒有，暫時沒有這個貨 |
+| Toyota Vios（2017）引擎腳膠 engine mounting | 有。先告訴買家有，是哪一款等老闆 Lun 再告訴我們（老闆說 12/31 給） |
+| KYB RS Ultra 不含 bearing 的套裝 | 沒有，套裝都是 Alza type（含 bearing）。建議買 1 set（前 + 後），再另外買別的 absorber mounting |
+| KYB RS Ultra 什麼時候補貨 | 暫時不確定 |
+
+## 3.48 產品規格、品牌、產地
+
+| 買家問 | 答案 |
+|---|--- |
+| 有沒有附某個配件（例如傳動軸的 ABS gear） | **以產品圖片為準**，圖片有什麼就附什麼 |
+| 傳動軸套裝有沒有送左右 oil seal | 看訂單的 variation：寫 **FOC OILSEAL** 的已經包含；沒寫的要另外買 |
+| 引擎腳膠（例如 Myvi P-ALZA MANUAL ENG MTG REAR）有沒有附 bracket | 沒有，不附 bracket |
+| Myvi KYB RS Ultra 的 mounting 有沒有 bearing | 有，bearing 號碼 48609-BZ060 |
+| KYB RS Ultra combo 的價錢是不是前後全套 | 看 variation：寫 rear 的只是後面的價錢，不是前後全套 |
+| NIKKEN 前下臂 + stabilizer link + bush 全套是不是左右兩邊 | 是 full set，左右都有 |
+| Perodua 原廠 stockist 的產品（例如下臂 + stabilizer link + bush）是 Genuine 還是 OEM | Genuine |
+| Toyota Vios NCP93 電動 steering rack 是 original 還是 OEM | **是 OEM**（不可以說 original） |
+| Pajero Sport 傳動軸哪裡製造 | **random brand**，clear stock，產地不清楚（不可以說 original） |
+| Kancil 前下臂是不是 TRW Taiwan | 不是 |
+| NIKKEN 避震器是不是日本製 | 是，日本製（買家要證明 → 問老闆） |
+| Castrol Magnatec 10W-40 哪裡製造 | 不清楚 |
+| KYB RS Ultra 避震器是哪一年製造的（manufacturing year） | 今年 |
+| ORI Perodua Gearbox Oil Cooler 耐多少度 | 不清楚；是原裝 |
+| ORI Perodua Gearbox Oil Cooler 大概可以用多少公里 | 大概 80k km |
+| 買家說原裝的 Perodua gearbox oil cooler 應該有兩條線，懷疑不是原裝 | 老闆說**先不理**：不用回，也不用再問老闆 |
+| ORI Toyota Long Life Coolant（SKU TYC）是不是 1 公升 | 是，1L |
+| KHYUNYUNG absorber mounting 質量能不能跟 KYB 比 | 不清楚，只說這個牌子有 1 年 warranty，不要比較 |
+| ORI Perodua Gearbox Oil Cooler 要看原廠盒子照片、part number，問是 Genuine 還是 ACM | 只發一個 emoji 🙏（老闆決定） |
+| ORI Toyota Thailand power steering rack（Avanza F601 / F602）是不是 genuine | 是 genuine |
+| NIKKEN Myvi Lagi Best / Icon（2011-2017）drive shaft 有沒有 ABS | 不清楚 |
+| 標題寫 FRONT / REAR 2 PCS 的彈簧（例如 Hyundai Matrix）是前面還是後面 | 先看產品的 **variation** 有沒有前 / 後可以選，再告訴買家；看不出來 → **自己用零件號查**（老闆說）。Hyundai 零件號 **55330** 開頭 = 後面（rear），**54630** 開頭 = 前面（front）；Hyundai Matrix 55330-17100 = 後面 |
+| KHYUNYUNG absorber mounting（KY-ALZA ABS MTG 2PCS）中間有沒有 rubber pad | 先問買家 rubber pad 是指哪一個 |
+| JCS Japan Myvi sport spring 會降幾 inch | 不清楚 |
+| VW 車要 32mm 的那款 GSP 零件 | 不清楚 |
+| Thailand / Malaysia / Japan 三款推薦哪個 | 推薦 JAPAN；哪個 bush 有 metal 不清楚 |
+
+（全文完）
