@@ -708,7 +708,8 @@
 
 - **嫌出貨慢，要取消訂單** → 不同意取消，請他收到時**拒收**；可以說明假期期間會比較慢，包裝的同事也有家人要陪。（內部：之後會把他列入黑名單，**這句不要對買家講**）
   - BM：「Maaf bos 🙏 order ni x boleh tarik balik ye. Musim cuti memang lambat sikit, team packing kami tengah kejar. Kalau bos memang tak nak, boleh reject parcel masa sampai ye」
-- **已安排運輸還想取消** → 已經包裝好，很難再去找包裹，不能取消
+- **已安排運輸還想取消、改款** → 已經包裝好，很難再去找包裹，不能取消。右邊 Order 往下看，有 **Tracking Number** = 已經安排，不可以回「Boleh」
+- **Order 寫 In Cancel、有 Accept / Reject**（買家申請了取消，等我們批准）→ 不要按，告訴買家在 check，並在 WhatsApp 問老闆要不要批准：買家、店名、訂單號、金額
 - **取件失敗（Pickup attempt unsuccessful）** → **先看那張單現在的狀態**：已經是 **Shipped** → 告訴買家已經寄出了，不要再說 rider 會來取件；還沒寄 → 請買家放心，我們會再安排 rider，今天或明天來取件
   - BM：「Jangan risau bos 🙏 kami arrange rider semula, hari ni atau esok rider akan datang pickup ye」
   - EN：「Don't worry boss 🙏 we will arrange the rider again, today or tomorrow the rider will come to pick up ya」
@@ -723,9 +724,8 @@
 - **投訴派送員態度** → 派送是 SPX 負責的，請他問 Shopee customer service
 - **要求通知派送員（例如改送樓層）** → 我們沒有派送員的聯絡方式，請他自己聯絡派送員
 - **問快遞每天幾點來收件**、**訂單被取消後 pickup 為什麼失敗** → 不確定，不要亂猜
-- **Instant Delivery 要改地址或取消**→ 告訴他這個是 Instant Delivery，已經安排送貨員取貨了，我們改不到地址，也不能取消
+- **Instant Delivery 要改地址或取消**→ 告訴他已經安排送貨員取貨了，我們改不到地址，也不能取消
   - BM：「Maaf bos 🙏 ni order Instant Delivery, rider dah diarrange untuk ambil barang, jadi kami x boleh tukar alamat & x boleh tarik balik order ni ye」
-  - EN：「Sorry boss 🙏 this is an Instant Delivery order, the rider is already arranged to pick up, so we can't change the address or withdraw the order ya」
 - **Instant Delivery 要求重新安排 rider** → 可以
 - **Instant Delivery 顯示隔天以後才到，而明天是公共假期** → 提醒他明天是公假
 - **要用黑色塑膠袋包裝** → 儘量安排
